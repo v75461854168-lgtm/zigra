@@ -209,7 +209,7 @@ text(s, M, Inches(3.6), Inches(5.6), Inches(1.4),
      "Para quem sabe que o perfil não está bom, mas não sabe o que mudar primeiro.", size=17, color=MUTED_D)
 text(s, M, Inches(5.0), Inches(5.6), Inches(1.6),
      [[("Prazo: ", {"bold": True, "color": LIME}), ("5 dias úteis", {})],
-      [("Investimento: ", {"bold": True, "color": LIME}), ("[definir na planilha — D-02]", {})],
+      [("Investimento: ", {"bold": True, "color": LIME}), ("a partir de R$ 750", {})],
       [("Bônus: ", {"bold": True, "color": LIME}), ("valor abatido se você contratar um projeto ou plano em até 30 dias", {})]],
      size=14, color=PAPER, spacing=8)
 deliv = ["Nota por área: bio, destaques, feed, Stories, WhatsApp e link", "10 ações priorizadas por impacto e esforço",
@@ -219,17 +219,17 @@ box(s, Inches(7.1), Inches(1.3), Inches(5.6), Inches(5.6), RGBColor(0x22, 0x22, 
 kicker(s, Inches(7.45), Inches(1.6), "Você recebe", LIME)
 text(s, Inches(7.45), Inches(2.05), Inches(5.0), Inches(4.6), [[("→  ", {"color": LIME, "bold": True}), (d, {})] for d in deliv],
      size=15, color=PAPER, spacing=14)
-notes(s, "Oferta nova (v2). Valor pendente de validação na planilha de precificação. Não prometa resultados; prometa clareza.")
+notes(s, "Oferta de entrada. Faixa de referência: R$ 750–1.200 (planilha revisada 2026). R$ 750 é o valor de lançamento. Não prometa resultados; prometa clareza.")
 
 # ---------- 09 PLANOS ----------
 s = new()
 header(s, "Gestão criativa de conteúdo", n)
 title(s, "Planos mensais", size=36)
-plans = [("Fashion Start", "R$ 1.190", "Para profissionalizar a presença e criar consistência.",
+plans = [("Fashion Start", "R$ 1.490", "Para profissionalizar a presença e criar consistência.",
           ["8 publicações de feed", "4 sequências de Stories", "2 vídeos curtos", "Calendário e legendas", "Agendamento", "Relatório + 1 reunião"], PAPER, INK, None),
-         ("Fashion Growth", "R$ 1.990", "Para ampliar o alcance e atrair novas clientes.",
+         ("Fashion Growth", "R$ 2.490", "Para ampliar o alcance e atrair novas clientes.",
           ["12 publicações de feed", "8 sequências de Stories", "4 vídeos curtos", "Planejamento de campanha", "Gestão de Meta Ads", "Otimização semanal e relatório"], INK, PAPER, "Crescimento"),
-         ("Fashion Performance", "R$ 3.490", "Para integrar conteúdo, mídia e conversão.",
+         ("Fashion Performance", "R$ 3.990", "Para integrar conteúdo, mídia e conversão.",
           ["16 publicações de feed", "12 sequências de Stories", "6 vídeos curtos", "Gestão de Meta Ads", "1 landing page por trimestre", "Análise de conversão · reuniões quinzenais"], PAPER, INK, None)]
 for i, (a, p, d, its, c, tc, tag) in enumerate(plans):
     x = M + i * Inches(4.1); y = Inches(2.2)
@@ -245,16 +245,16 @@ for i, (a, p, d, its, c, tc, tag) in enumerate(plans):
 text(s, M, Inches(6.85), Inches(12.2), Inches(0.5),
      "Valores de referência, confirmados em proposta após diagnóstico. Não incluem verba de mídia, produção presencial ou e-commerce. Implantação inicial cobrada à parte. Resultados não são garantidos.",
      size=10, color=MUTED)
-notes(s, "ATENÇÃO (D-02/D-03): preços são hipóteses ainda não validadas. Com 5 h/semana, só cabe 1 cliente Start. Growth e Performance dependem de mais horas ou parceiros. Remova este slide se ainda não validou os valores.")
+notes(s, "Preços de referência da planilha revisada 2026. Capacidade: 14 h/semana (~36 h faturáveis/mês) comporta 1 cliente Start. Growth e Performance só com parceiro ou mais horas (D-03). Se o cliente não tem capacidade de investir em recorrência, conduza para o Diagnóstico ou um projeto.")
 
 # ---------- 10 PROJETOS ----------
 s = new(CORAL)
 header(s, "Projetos sob demanda", n, mono=True)
 title(s, "Entregas fechadas, com começo, meio e fim.", size=34, w=Inches(11))
-projs = [("Identidade de Marca", "Posicionamento, logotipo, paleta, tipografia, tom de voz, mini-manual e templates.", "3–4 semanas", "R$ 800 – 2.000"),
-         ("Campanha de Coleção", "Conceito, direção de arte, imagens (fotos e/ou IA preservando o produto), carrossel, Stories, Reel e criativos.", "2 semanas", "R$ 500 – 1.200"),
-         ("Landing Page", "Página de coleção ou captação, integrada ao WhatsApp, com analytics básico.", "2–3 semanas", "R$ 1.200 – 2.500"),
-         ("Setup de Meta Ads", "Conta, pixel, públicos, 1 campanha e 3 criativos, com guia de leitura.", "1 semana", "R$ 400 – 700")]
+projs = [("Identidade de Marca", "Posicionamento, logotipo, paleta, tipografia, tom de voz, mini-manual e templates.", "3–4 semanas", "R$ 2.500 – 5.000"),
+         ("Campanha de Coleção", "Conceito, direção de arte, imagens (fotos e/ou IA preservando o produto), carrossel, Stories, Reel e criativos.", "2 semanas", "R$ 1.200 – 2.500"),
+         ("Landing Page", "Página de coleção ou captação, integrada ao WhatsApp, com analytics básico.", "2–3 semanas", "R$ 1.800 – 3.500"),
+         ("Setup de Meta Ads", "Conta, pixel, públicos, 1 campanha e 3 criativos, com guia de leitura.", "1 semana", "R$ 500 – 1.000")]
 for i, (a, b, pz, v) in enumerate(projs):
     x = M + (i % 2) * Inches(6.1); y = Inches(2.4) + (i // 2) * Inches(2.2)
     box(s, x, y, Inches(5.95), Emu(19050), INK)
@@ -263,7 +263,7 @@ for i, (a, b, pz, v) in enumerate(projs):
     text(s, x, y + Inches(0.75), Inches(5.6), Inches(0.9), b, size=13)
     text(s, x, y + Inches(1.55), Inches(4), Inches(0.3), "Prazo: " + pz, size=11, bold=True)
 text(s, M, Inches(6.85), Inches(12.2), Inches(0.4), "Faixas de referência, confirmadas em proposta. Site institucional, e-commerce e automação de WhatsApp sob consulta.", size=10)
-notes(s, "Faixas herdadas dos materiais v1. Validar na planilha antes de enviar a clientes (D-02).")
+notes(s, "Faixas de referência da planilha revisada 2026 (fontes públicas brasileiras). O valor final depende do escopo e vai na proposta.")
 
 # ---------- 11 PROCESSO ----------
 s = new()
@@ -346,14 +346,14 @@ notes(s, "Feche com uma pergunta de agenda: 'Podemos marcar a conversa de 20 min
 s = new(INK)
 s.shapes.add_picture(ROOT + "/02-BRANDING/logotipos/png/zigra-vertical-cor-fundo-escuro-2000px.png", Inches(4.9), Inches(1.2), height=Inches(3.2))
 diag_bar(s, Inches(8.8), Inches(1.0), Inches(5), LIME)
-contacts = [("WhatsApp", "[definir — D-04]"), ("E-mail", "[definir — D-04]"), ("Instagram", "[definir — D-04]"), ("Site", "[definir — D-04]")]
+contacts = [("WhatsApp", "(62) 99553-1398"), ("Instagram", "@zigramarketing"), ("Site", "zigra-vert.vercel.app")]
 for i, (a, b) in enumerate(contacts):
-    x = M + i * Inches(3.07)
-    box(s, x, Inches(5.3), Inches(2.9), Emu(12700), LIME)
-    text(s, x, Inches(5.45), Inches(2.9), Inches(0.3), a.upper(), size=10, bold=True, color=LIME)
-    text(s, x, Inches(5.8), Inches(2.9), Inches(0.4), b, size=15, color=PAPER)
+    x = M + i * Inches(4.1)
+    box(s, x, Inches(5.3), Inches(3.8), Emu(12700), LIME)
+    text(s, x, Inches(5.45), Inches(3.8), Inches(0.3), a.upper(), size=10, bold=True, color=LIME)
+    text(s, x, Inches(5.8), Inches(3.8), Inches(0.4), b, size=15, color=PAPER)
 text(s, M, Inches(6.75), Inches(12), Inches(0.4), "Marcas em movimento.", size=16, font=DISP, bold=True, color=PAPER)
-notes(s, "Substitua os campos de contato quando os canais estiverem criados (decisão D-04).")
+notes(s, "Contatos oficiais (D-04). O WhatsApp é o canal principal de fechamento. Inclua o e-mail profissional quando for criado.")
 
 out = ROOT + "/04-COMERCIAL/apresentacao/ZIGRA_Apresentacao_Comercial.pptx"
 prs.save(out); print("ok", n, "slides")

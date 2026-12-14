@@ -64,5 +64,5 @@ for t in ["Contratação recorrente mensal; período mínimo sugerido: [3] meses
     d.add_paragraph(t,style="List Number")
 d.add_heading("11. Próximo passo",level=2)
 p("Para começar, responda \"De acordo\" a esta proposta. Enviaremos o contrato e o briefing de onboarding, e o kick-off acontece em até 5 dias úteis.",bold=True)
-p("\n[Nome] · Direção criativa · ZIGRA Studio\n[WhatsApp] · [e-mail] · [site]\nMarcas em movimento.",color=MUT)
+p("\n[Nome] · Direção criativa · ZIGRA Studio\nWhatsApp (62) 99553-1398 · Instagram @zigramarketing · zigra-vert.vercel.app\nMarcas em movimento.",color=MUT)
 d.save("/home/user/zigra/04-COMERCIAL/propostas/ZIGRA_Modelo_Proposta_Comercial.docx"); print("ok")

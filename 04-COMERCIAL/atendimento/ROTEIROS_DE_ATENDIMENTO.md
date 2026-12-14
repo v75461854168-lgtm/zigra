@@ -16,10 +16,10 @@
 | Atalho | Texto |
 |---|---|
 | `/servicos` | Trabalhamos com 3 formatos: **Diagnóstico de Vitrine Digital** (análise + 10 ações), **projetos** (identidade, campanha de coleção, landing page) e **gestão criativa de conteúdo** mensal. Qual faz mais sentido para o seu momento? |
-| `/diagnostico` | O Diagnóstico analisa seu Instagram, WhatsApp e link na bio e entrega 10 ações priorizadas, bio reescrita e uma reunião de 45 min. Prazo: 5 dias úteis. Investimento: [valor]. Se depois você contratar um projeto ou plano em até 30 dias, abatemos o valor. |
+| `/diagnostico` | O Diagnóstico analisa seu Instagram, WhatsApp e link na bio e entrega 10 ações priorizadas, bio reescrita e uma reunião de 45 min. Prazo: 5 dias úteis. Investimento: R$ 750 (valor de lançamento). Se depois você contratar um projeto ou plano em até 30 dias, abatemos o valor. |
 | `/conversa` | Que tal uma conversa de 20 min para eu entender sua marca? Tenho [dia] às [hora] ou [dia] às [hora]. Qual fica melhor? |
 | `/portfolio` | Aqui estão projetos conceituais que mostram como pensamos: [link]. São marcas fictícias, criadas para demonstrar método e direção de arte. |
-| `/preco` | Os valores dependem do escopo. Para referência: projetos a partir de [valor] e planos mensais a partir de [valor]. Depois da conversa, envio uma proposta fechada, sem surpresas. |
+| `/preco` | Os valores dependem do escopo. Para referência: o Diagnóstico sai por R$ 750, projetos a partir de R$ 1.200 (campanha de coleção) e planos mensais a partir de R$ 1.490. Depois da conversa, envio uma proposta fechada, sem surpresas. |
 | `/proposta` | Proposta enviada! Ela vale por 15 dias. Fico à disposição para ajustar o que for preciso. Posso te chamar na [dia] para tirar dúvidas? |
 
 ## 3. Follow-up depois da proposta

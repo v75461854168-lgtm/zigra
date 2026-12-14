@@ -1,7 +1,17 @@
 # ZIGRA — Configuração dos canais comerciais
 
-> **Nenhuma conta foi criada, alterada ou publicada.** Este documento traz textos prontos e passos para execução manual. Dados de contato oficiais estão pendentes (**D-04**): domínio, e-mail, número de WhatsApp e @ do Instagram.
-> Sugestão de @ (verificar disponibilidade): `@zigra.studio` → alternativas `@zigrastudio`, `@studiozigra`.
+> **Nenhuma conta foi criada, alterada ou publicada por este projeto.** Este documento traz textos prontos e passos para execução manual.
+
+**Contatos oficiais (D-04, DECISÃO de 14/12/2026)**
+
+| Canal | Contato | Link |
+|---|---|---|
+| Instagram | `@zigramarketing` | https://www.instagram.com/zigramarketing/ |
+| WhatsApp | (62) 99553-1398 | https://wa.me/5562995531398 |
+| Site | zigra-vert.vercel.app (**mantido como está**) | https://zigra-vert.vercel.app/ |
+| E-mail | **pendente** | — |
+
+**Área de atuação (D-06):** Brasil, com atendimento remoto.
 
 ## Jornada de contato (visão geral)
 
@@ -24,7 +34,7 @@ LinkedIn (opcional, B2B) ──────────────────�
 | Tipo de conta | Profissional · categoria "Serviço de marketing" ou "Designer gráfico" |
 | Nome (campo pesquisável) | `ZIGRA Studio · Marketing para Moda` |
 | Foto | `02-BRANDING/logotipos/avatar/avatar-instagram-1080.png` |
-| Link | WhatsApp com mensagem pronta (`https://wa.me/55DDDNUMERO?text=Oi%2C%20vim%20pelo%20Instagram`) ou página de links com: WhatsApp · Portfólio · Diagnóstico |
+| Link | WhatsApp com mensagem pronta: `https://wa.me/5562995531398?text=Oi%2C%20vim%20pelo%20Instagram` (ou o site, que já leva ao WhatsApp) |
 | Próxima ação esperada | Tocar no link e iniciar conversa, ou comentar "DIAGNÓSTICO" |
 
 **Bio (escolha uma, até 150 caracteres):**
@@ -60,7 +70,7 @@ Legendas prontas em `03-CONTENT/SISTEMA_EDITORIAL_E_PAUTAS.md`.
 | Descrição (até 256) | `Estúdio de marketing criativo para marcas de moda. Estratégia, identidade, conteúdo e campanhas com direção de arte e IA com critério. Comece pelo Diagnóstico de Vitrine Digital. Marcas em movimento.` |
 | Horário | [seg–sex 9h–18h] |
 | Foto | avatar oficial |
-| Catálogo | 3 itens: Diagnóstico de Vitrine Digital · Projetos (Identidade, Campanha, Landing) · Gestão Criativa de Conteúdo. Preço: "sob proposta" até validar (D-02) |
+| Catálogo | 3 itens: Diagnóstico de Vitrine Digital · Projetos (Identidade, Campanha, Landing) · Gestão Criativa de Conteúdo. Preços: Diagnóstico "a partir de R$ 750"; projetos e planos "sob proposta" (faixas na arquitetura de serviços) |
 | Etiquetas | `Novo lead` · `Qualificado` · `Conversa agendada` · `Proposta enviada` · `Cliente` · `Não agora` |
 | Mensagens e atalhos | `04-COMERCIAL/atendimento/ROTEIROS_DE_ATENDIMENTO.md` |
 | Próxima ação esperada | Agendar conversa de 20 min |
@@ -70,7 +80,7 @@ Legendas prontas em `03-CONTENT/SISTEMA_EDITORIAL_E_PAUTAS.md`.
 | Item | Definição |
 |---|---|
 | Objetivo | Propostas, contratos, onboarding, relatórios |
-| Endereço | `contato@[dominio]` + `[nome]@[dominio]` — **domínio a registrar (D-04)**. O `contato@zigra.studio` do manual v1 não foi verificado |
+| Endereço | **Pendente.** Sem domínio próprio, a opção imediata é um Gmail dedicado (ex.: `zigramarketing@gmail.com`, verificar disponibilidade). Com domínio, usar `contato@[dominio]`. O `contato@zigra.studio` do manual v1 não foi verificado |
 | Assinatura | `05-CANAIS/email/assinatura-email.html` (pronta para colar) |
 | Assuntos padrão | `ZIGRA · Proposta [Marca] · Nº AAAA-000` · `ZIGRA · Relatório [Mês] · [Marca]` |
 | Resposta-padrão de proposta | "Olá, [nome]! Segue a proposta conforme nossa conversa. Destaquei no item 3 o porquê da recomendação. Fico à disposição. Ela vale por 15 dias." |
@@ -80,17 +90,17 @@ Legendas prontas em `03-CONTENT/SISTEMA_EDITORIAL_E_PAUTAS.md`.
 | Item | Definição |
 |---|---|
 | Objetivo | Credibilidade e caminho até o WhatsApp |
-| Base | `05-CANAIS/website/site-atual-original/index.html` (já publicado em zigra-vert.vercel.app) |
+| Base | **Site atual mantido** (zigra-vert.vercel.app). Versão com contatos oficiais: `05-CANAIS/website/site-atual-contatos/index.html` (3 linhas alteradas) |
 | Correções | `05-CANAIS/website/CORRECOES_DO_SITE.md` |
 | Portfólio | Publicar o PDF conceitual como página "Projetos" ou link para o PDF |
 | Próxima ação esperada | Botão "Vamos conversar" → WhatsApp com mensagem pronta |
 
-## 5. Google Business Profile — **quando aplicável**
+## 5. Google Business Profile — **não prioritário (D-06: Brasil, remoto)**
 
-Recomendado **somente se** houver endereço ou área de atendimento definida e intenção de captar clientes locais. Pode ser criado como "empresa de área de serviço" sem expor endereço residencial.
+O perfil serve para buscas locais ("agência de marketing perto de mim") e exige endereço ou áreas de atendimento delimitadas. Com atuação nacional e remota, ele traz pouco retorno. **Recomendação:** não criar agora. Se no futuro quiser captar clientes de uma cidade específica, crie-o como "empresa de área de serviço", sem expor endereço residencial, com o texto abaixo.
 - Categoria: Agência de marketing · Nome: ZIGRA Studio
 - Descrição (750): `A ZIGRA Studio é um estúdio de marketing criativo para boutiques, lojas de moda, calçados, acessórios e marcas independentes. Combinamos estratégia, design e tecnologia para fortalecer a presença digital: identidade de marca, conteúdo para Instagram, campanhas de coleção, landing pages e anúncios. Comece pelo Diagnóstico de Vitrine Digital.`
-- **Pendente:** cidade/área de atuação (D-06).
+- D-06 decidido: Brasil (remoto).
 
 ## 6. LinkedIn — **opcional, baixa prioridade**
 
@@ -101,9 +111,10 @@ O público prioritário (donas de boutique) usa pouco o LinkedIn. Recomendação
 ## Checklist operacional de configuração
 
 **Decisões (antes de tudo)**
-- [ ] D-04: escolher @, registrar domínio, criar e-mail, separar número de WhatsApp comercial
-- [ ] D-01: aprovar o símbolo vetorial
-- [ ] D-02: preencher a planilha e definir o preço do Diagnóstico
+- [x] D-04: @zigramarketing · WhatsApp (62) 99553-1398 · site mantido · [ ] e-mail profissional
+- [x] D-01: símbolo vetorial aprovado
+- [x] D-06: Brasil, remoto
+- [x] D-02: preços de referência da planilha revisada 2026 (Diagnóstico a partir de R$ 750)
 
 **Instagram**
 - [ ] Converter para conta profissional e preencher nome, categoria e bio
@@ -115,15 +126,15 @@ O público prioritário (donas de boutique) usa pouco o LinkedIn. Recomendação
 **WhatsApp Business**
 - [ ] Instalar o app no número comercial · perfil completo
 - [ ] Saudação, ausência e respostas rápidas · catálogo com 3 itens · etiquetas
-- [ ] Gerar link `wa.me` com mensagem pronta
+- [x] Link pronto: `https://wa.me/5562995531398?text=Oi%2C%20vim%20pelo%20Instagram`
 
 **E-mail e documentos**
-- [ ] Configurar a assinatura HTML · modelo de proposta com o novo contato
-- [ ] Atualizar contatos na apresentação (slide 15) e no portfólio (última página)
+- [ ] Configurar a assinatura HTML (contatos já inseridos; falta o e-mail e o nome)
+- [x] Contatos atualizados na apresentação (slide 15), no portfólio (última página), na proposta e no manual
 
 **Site**
-- [ ] Aplicar as correções de `CORRECOES_DO_SITE.md`, sobretudo o número do WhatsApp
-- [ ] Trocar o favicon pelo pacote novo · publicar o portfólio
+- [ ] Testar o botão do WhatsApp no site publicado. Se ainda abrir o número fictício, publicar `website/site-atual-contatos/index.html` (ver `CORRECOES_DO_SITE.md`)
+- [ ] Opcional: favicon novo e link para o portfólio
 
 **Controle**
 - [ ] Planilha de leads (aba "Prospecção" do cronograma de lançamento)

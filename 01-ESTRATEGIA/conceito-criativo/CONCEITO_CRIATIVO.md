@@ -66,6 +66,8 @@ O manifesto ("não seguir a linha"), a tagline ("Marcas em movimento") e o nome 
 
 ## 6. Direção para IA [consolidado de `DIRETRIZES PARA PRODUÇÃO COM IA`]
 
+**Ferramenta oficial (DECISÃO, 14/12/2026): Nano Banana (Google Gemini).** Prompts-base, edição de produto real e organização dos arquivos estão em `03-CONTENT/lab/GUIA_NANO_BANANA.md`.
+
 Fluxo: objetivo → conceito e referências → prompt e direção de arte → alternativas → seleção e pós-produção → **validação de fidelidade** → adaptação de formatos.
 
 **Critérios de aprovação de imagem gerada:**

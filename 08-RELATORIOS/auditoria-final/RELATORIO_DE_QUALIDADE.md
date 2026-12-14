@@ -50,8 +50,8 @@
 
 ## 4. Riscos remanescentes
 
-1. **Capacidade × preço** (alto): vender planos recorrentes nos preços atuais equivale a ~R$ 55/h contra ~R$ 363/h necessários no cenário de exemplo. As premissas são editáveis e precisam ser preenchidas com números reais.
-2. **Lançar com placeholders** (alto): WhatsApp `5500000000000` no site; contatos genéricos nos slides.
+1. **Capacidade × preço** (alto): *(atualizado em 14/12: 14 h/semana e preços revisados)* os planos rendem ~R$ 52–58/h, contra ~R$ 182/h necessários para a meta de R$ 5.000. Os projetos fechados rendem ~R$ 91–228/h. As premissas são editáveis e precisam ser preenchidas com números reais.
+2. **Site publicado** (médio, *atualizado*): contatos já inseridos nos materiais. Falta confirmar se o site publicado tem o WhatsApp real e os preços novos (`CORRECOES_DO_SITE.md`).
 3. **Portfólio só conceitual** (médio): é honesto, mas convence menos. Priorizar o 1º case real com autorização.
 4. **Peças antigas de IA circulando** (médio): as 26 imagens Gemini têm erros de grafia; não reutilizar.
 5. **Fontes de IA divergentes** (baixo): imagens com texto embutido não seguem a tipografia; sempre compor o texto no template.
@@ -61,3 +61,15 @@
 - **Mensal (30 min):** atualizar `STATUS_DO_PROJETO.md`, a aba KPIs e a seção 2 deste relatório.
 - **Mudança de marca:** qualquer alteração em logo, paleta ou nomes passa por `02-BRANDING/sistema-visual/zigra-tokens.json` primeiro e depois regenera os arquivos via `_src/`.
 - **Versão:** manual v2 → v2.1 após D-01.
+
+## 6. Atualização de 14/12/2026 (decisões do usuário)
+
+| Item | Efeito |
+|---|---|
+| D-01 aprovado | Sistema visual e manual: 4 → **5 (validado)**. Manual passa a v2.1 |
+| D-04 (Instagram, WhatsApp, site mantido) | Contatos inseridos em: apresentação, portfólio, proposta, manual, assinatura, site (`site-atual-contatos/`). Comercial: 3 → **3,5** (falta D-02) |
+| D-06 Brasil, remoto | Google Business despriorizado; prospecção sem critério geográfico |
+| Nano Banana | Guia de produção criado; regras de "imagem sem texto" e fidelidade de produto mantidas |
+| Planilha revisada pelo usuário | **Erro encontrado e corrigido:** a linha "Cabe na capacidade?" apontava para uma célula vazia (`Premissas!B14`) e mostrava "NÃO" para todos os planos. Corrigido para `B16`: o Start (~25,8 h) cabe nas ~36,4 h faturáveis; Growth e Performance não |
+| 14 h/semana e preços revisados | **Propagados** (confirmação do usuário): arquitetura de serviços, apresentação (slides 8–10), roteiros de atendimento, plano de lançamento, cronograma, `.ics`, sistema editorial, canais e cópias do site. Operacional: 3 → **3,5**. Comercial: 3,5 → **4** |
+| Risco que permanece | Carteira máxima que cabe (1 Start + 2 Diagnósticos) ≈ R$ 2.990/mês contra ≈ R$ 6.600 necessários para a meta. A meta depende de projetos fechados e do ajuste de escopo do Start (D-03) |
