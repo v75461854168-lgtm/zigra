@@ -26,5 +26,4 @@ Pendências detalhadas em `08-RELATORIOS/checklist/PENDENCIAS_E_VALIDACOES.md` �
 
 ## Registro técnico
 
-- Commits locais: `0f336c6`, `5a0a24b`, `2848b1e` e o commit de fechamento.
-- **Push para o GitHub não concluído:** o app Claude não tem permissão de escrita no repositório. Ver o relatório final.
+- Commits: `0f336c6`, `5a0a24b`, `2848b1e`, `067ae92` e o ajuste final, publicados no branch `claude/quirky-wozniak-snm79u` (sem pull request).

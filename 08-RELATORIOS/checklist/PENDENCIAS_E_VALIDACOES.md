@@ -30,4 +30,4 @@ Nada foi criado, publicado ou enviado. Ficam com você:
 - Deploy do site v2 na Vercel e configuração de domínio
 - Envio de qualquer mensagem de prospecção
 - Importar o `.ics` na sua agenda
-- **Push do branch para o GitHub:** falhou por falta de permissão do app Claude no repositório; os commits estão salvos localmente na sessão
+- Abrir pull request ou fazer merge do branch `claude/quirky-wozniak-snm79u` na branch principal
