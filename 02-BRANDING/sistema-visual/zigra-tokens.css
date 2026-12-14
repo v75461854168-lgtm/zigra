@@ -1,0 +1,12 @@
+:root{
+  /* ZIGRA Studio — design tokens v2 */
+  --zg-carvao:#171717; --zg-offwhite:#F5F2EB; --zg-lime:#B7F34A; --zg-roxo:#6655F5; --zg-coral:#FF705D;
+  --zg-muted:#77766F; --zg-line:rgba(23,23,23,.15); --zg-line-inv:rgba(245,242,235,.18);
+  --zg-font-display:"Space Grotesk",system-ui,sans-serif; --zg-font-text:"DM Sans",system-ui,sans-serif;
+  --zg-fs-display:clamp(64px,10vw,160px); --zg-fs-h1:56px; --zg-fs-h2:32px; --zg-fs-h3:24px;
+  --zg-fs-body:16px; --zg-fs-caption:13px; --zg-fs-kicker:13px; --zg-fs-ui:14px;
+  --zg-ls-display:-0.05em; --zg-ls-h1:-0.04em; --zg-ls-h2:-0.02em; --zg-ls-kicker:0.14em;
+  --zg-lh-display:.92; --zg-lh-h1:1.05; --zg-lh-body:1.5;
+  --zg-space-1:4px; --zg-space-2:8px; --zg-space-3:12px; --zg-space-4:16px; --zg-space-5:24px; --zg-space-6:32px; --zg-space-7:48px; --zg-space-8:64px; --zg-space-9:96px;
+  --zg-radius-pill:999px; --zg-angle:-15deg; --zg-wrap:1240px;
+}

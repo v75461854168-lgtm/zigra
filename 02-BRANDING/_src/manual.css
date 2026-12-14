@@ -1,0 +1,32 @@
+@page{size:1600px 900px;margin:0}
+:root{--ink:#171717;--paper:#F5F2EB;--lime:#B7F34A;--violet:#6655F5;--coral:#FF705D;--muted:#77766F;--line:rgba(23,23,23,.15)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",sans-serif;color:var(--ink)}
+.pg{width:1600px;height:900px;position:relative;overflow:hidden;background:var(--paper);break-after:page}
+.dark{background:var(--ink);color:var(--paper)} .lime{background:var(--lime)}
+.top{position:absolute;top:40px;left:64px;right:64px;display:flex;justify-content:space-between}
+.kick{font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.disp{font:700 120px/.92 "Space Grotesk";letter-spacing:-.045em}
+.h1{font:700 48px/1.05 "Space Grotesk";letter-spacing:-.03em}
+.h3{font:700 26px/1.1 "Space Grotesk";letter-spacing:-.02em}
+.p{font-size:18px;line-height:1.5} .p p{margin-bottom:14px}
+.sm{font-size:14px;line-height:1.45}
+.muted{color:var(--muted)} .dark .muted{color:#a9a69d}
+.c-lime{color:var(--lime)} .c-coral{color:var(--coral)}
+.bar{position:absolute;height:44px;transform:rotate(-15deg);transform-origin:left center}
+.rule{border-top:1px solid var(--line);padding-top:12px} .rule.dk{border-top:2px solid var(--ink)}
+.toc{columns:2;font:500 19px/2 "Space Grotesk";padding-left:28px}
+.warn{background:#fff;border-left:5px solid var(--coral);padding:14px 18px;font-size:15px;line-height:1.45;margin-top:18px;color:var(--ink)}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.tile{height:250px;display:flex;align-items:center;justify-content:center;background:#ECE8DF;margin-bottom:10px;overflow:hidden;position:relative}
+.ok{color:#3c7a12} .no{color:#d1402c}
+.tb{border-collapse:collapse;font-size:16px} .tb th{text-align:left;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:8px 10px 8px 0;border-bottom:2px solid currentColor}
+.tb td{padding:10px 10px 10px 0;border-bottom:1px solid rgba(245,242,235,.2)} .tb.light td{border-bottom:1px solid var(--line)}
+.cb{height:200px;padding:18px;font:700 34px "Space Grotesk";display:flex;flex-direction:column;justify-content:space-between} .cb small{font:500 13px "DM Sans"}
+.cb.x{outline:3px solid #d1402c;outline-offset:-3px}
+.el{width:100%;height:330px;object-fit:cover;margin-bottom:10px;display:block}
+.ph{height:330px;background-size:cover;background-position:center 30%;margin-bottom:14px}
+code{font-size:.9em;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:3px}
+.dark code{background:rgba(255,255,255,.1)}

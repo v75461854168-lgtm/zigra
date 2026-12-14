@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171717" />
+  <meta name="description" content="ZIGRA Studio — estratégia, criatividade e tecnologia para marcas em movimento." />
+  <title>ZIGRA Studio — Marcas em movimento</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #171717;
+      --canvas: #f5f2eb;
+      --lime: #b7f34a;
+      --electric: #6655f5;
+      --coral: #ff705d;
+      --muted: #77766f;
+      --line: rgba(23,23,23,.15);
+      --font-display: "Space Grotesk", sans-serif;
+      --font-body: "DM Sans", sans-serif;
+      --wrap: 1240px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); font-family: var(--font-body); }
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea, select { font: inherit; }
+    img { max-width: 100%; display: block; }
+    .wrap { width: min(var(--wrap), calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow { font: 700 11px var(--font-body); letter-spacing: .16em; text-transform: uppercase; }
+    .section { padding: 112px 0; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:32px; margin-bottom:46px; }
+    .section-head h2 { font: 600 clamp(38px, 5vw, 68px)/.98 var(--font-display); letter-spacing:-.065em; max-width:720px; margin:12px 0 0; }
+    .section-head p { max-width:330px; color:#66645f; line-height:1.65; margin:0; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:14px; padding:15px 20px; border-radius:999px; background:var(--lime); color:var(--ink); font-weight:700; border:1px solid var(--lime); transition:.25s ease; cursor:pointer; }
+    .btn:hover { transform:translateY(-3px); background:#c9ff69; box-shadow:0 10px 28px rgba(183,243,74,.2); }
+    .btn.dark { background:var(--ink); border-color:var(--ink); color:var(--canvas); }
+    .btn.dark:hover { background:var(--electric); border-color:var(--electric); }
+    .btn.outline { background:transparent; border-color:rgba(245,242,235,.4); color:var(--canvas); }
+    .btn.outline:hover { background:var(--canvas); color:var(--ink); }
+    .arrow { font-size:18px; line-height:1; }
+    /* Header */
+    .header { position:absolute; z-index:10; inset:0 0 auto; color:var(--canvas); }
+    .nav { height:88px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(245,242,235,.2); }
+    .logo { font:700 30px/.9 var(--font-display); letter-spacing:-.09em; }
+    .logo span { color:var(--lime); }
+    .logo small { display:block; font:600 8px var(--font-body); letter-spacing:.19em; margin-top:7px; }
+    .nav-links { display:flex; gap:30px; align-items:center; font-size:13px; color:rgba(245,242,235,.8); }
+    .nav-links a:hover { color:var(--lime); }
+    .nav-cta { padding:11px 16px; border:1px solid rgba(245,242,235,.45); border-radius:999px; font-size:12px; font-weight:700; }
+    .menu-btn { display:none; color:var(--canvas); background:none; border:0; font-size:25px; }
+    /* Hero */
+    .hero { min-height:790px; background:var(--ink); color:var(--canvas); position:relative; overflow:hidden; display:flex; align-items:center; padding:150px 0 72px; }
+    .hero::before { content:""; position:absolute; width:670px; height:670px; border:1px solid rgba(183,243,74,.22); border-radius:50%; right:-120px; top:80px; }
+    .hero::after { content:""; position:absolute; width:490px; height:490px; border:1px solid rgba(102,85,245,.5); border-radius:50%; right:-28px; top:170px; }
+    .hero-grid { position:relative; z-index:1; display:grid; grid-template-columns:1.15fr .85fr; gap:55px; align-items:center; }
+    .hero-copy .eyebrow { color:var(--lime); display:flex; align-items:center; gap:10px; }
+    .dot { width:7px; height:7px; border-radius:50%; background:var(--lime); display:inline-block; box-shadow:0 0 0 5px rgba(183,243,74,.13); }
+    .hero h1 { font:600 clamp(58px, 8vw, 112px)/.88 var(--font-display); letter-spacing:-.085em; margin:26px 0 24px; max-width:760px; }
+    .hero h1 .lime { color:var(--lime); }
+    .hero-copy > p { color:rgba(245,242,235,.72); font-size:17px; line-height:1.7; max-width:470px; margin-bottom:32px; }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .hero-note { display:flex; align-items:center; gap:12px; color:rgba(245,242,235,.55); font-size:11px; margin-top:52px; letter-spacing:.08em; text-transform:uppercase; }
+    .hero-art { min-height:475px; position:relative; display:grid; place-items:center; }
+    .art-frame { position:absolute; width:78%; height:88%; right:3%; top:4%; overflow:hidden; background:var(--electric); transform:rotate(5deg); border-radius:4px; }
+    .art-frame img { width:100%; height:100%; object-fit:cover; mix-blend-mode:normal; opacity:.88; filter:saturate(.9); }
+    .art-frame::after { content:""; position:absolute; inset:0; background:linear-gradient(140deg,rgba(102,85,245,.05),rgba(23,23,23,.28)); }
+    .art-sticker { position:absolute; z-index:2; width:150px; height:150px; border-radius:50%; background:var(--lime); color:var(--ink); display:grid; place-items:center; text-align:center; font:700 14px/1.1 var(--font-display); transform:rotate(-12deg); left:0; bottom:10%; box-shadow:0 18px 50px rgba(0,0,0,.25); }
+    .art-tag { position:absolute; right:0; top:2%; z-index:2; background:var(--coral); padding:12px 16px; color:var(--ink); font:700 11px var(--font-body); transform:rotate(4deg); }
+    .hero-index { position:absolute; bottom:28px; right:0; color:rgba(245,242,235,.45); font:500 11px var(--font-body); letter-spacing:.12em; }
+    /* Ticker */
+    .ticker { overflow:hidden; background:var(--lime); padding:17px 0; white-space:nowrap; }
+    .ticker-track { display:flex; width:max-content; animation:marquee 28s linear infinite; }
+    .ticker span { font:700 13px var(--font-display); letter-spacing:.13em; text-transform:uppercase; padding:0 28px; }
+    .ticker b { color:var(--electric); font-size:18px; }
+    @keyframes marquee { to { transform:translateX(-50%); } }
+    /* Intro */
+    .intro-grid { display:grid; grid-template-columns:.7fr 1.3fr; gap:70px; }
+    .intro-label { color:var(--electric); }
+    .intro-copy h2 { font:600 clamp(36px,5vw,66px)/1.02 var(--font-display); letter-spacing:-.065em; margin:0 0 28px; max-width:850px; }
+    .intro-copy h2 em { color:var(--electric); font-style:normal; }
+    .intro-copy p { max-width:620px; color:#66645f; line-height:1.8; font-size:16px; }
+    .intro-foot { display:flex; align-items:center; justify-content:space-between; margin-top:44px; padding-top:22px; border-top:1px solid var(--line); }
+    .intro-foot strong { font:600 13px var(--font-display); }
+    .intro-foot span { font-size:12px; color:var(--muted); }
+    /* Services */
+    .services { background:#e9e6de; }
+    .service-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+    .service-card { min-height:280px; padding:28px; background:var(--canvas); display:flex; flex-direction:column; justify-content:space-between; position:relative; overflow:hidden; transition:.3s ease; }
+    .service-card:hover { transform:translateY(-6px); background:var(--ink); color:var(--canvas); }
+    .service-card:hover p, .service-card:hover .service-num { color:rgba(245,242,235,.6); }
+    .service-num { color:var(--electric); font:600 12px var(--font-display); }
+    .service-card h3 { font:600 28px/1 var(--font-display); letter-spacing:-.05em; margin:30px 0 12px; }
+    .service-card p { color:#77766f; font-size:13px; line-height:1.65; max-width:270px; margin:0; }
+    .service-icon { position:absolute; right:25px; top:22px; width:42px; height:42px; border:1px solid var(--line); border-radius:50%; display:grid; place-items:center; font-size:18px; }
+    /* Work */
+    .work-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:18px; }
+    .project { position:relative; overflow:hidden; background:#ddd; min-height:420px; }
+    .project:nth-child(2) { margin-top:80px; min-height:340px; }
+    .project:nth-child(3) { min-height:340px; }
+    .project:nth-child(4) { margin-top:-80px; min-height:420px; }
+    .project img { position:absolute; width:100%; height:100%; object-fit:cover; transition:transform .7s cubic-bezier(.2,.7,.2,1); }
+    .project:hover img { transform:scale(1.06); }
+    .project::after { content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(0,0,0,.68),transparent 55%); }
+    .project-info { position:absolute; z-index:1; bottom:24px; left:26px; right:26px; color:white; display:flex; justify-content:space-between; align-items:end; gap:16px; }
+    .project-info small { text-transform:uppercase; letter-spacing:.14em; font-size:9px; color:var(--lime); }
+    .project-info h3 { font:600 28px var(--font-display); margin:8px 0 0; letter-spacing:-.04em; }
+    .project-info span { font-size:24px; }
+    .work-note { margin-top:24px; color:var(--muted); font-size:12px; line-height:1.6; }
+    /* Method */
+    .method { background:var(--electric); color:white; }
+    .method .section-head p { color:rgba(255,255,255,.72); }
+    .method .eyebrow { color:var(--lime); }
+    .method-grid { display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid rgba(255,255,255,.35); }
+    .method-step { padding:28px 24px 0 0; border-right:1px solid rgba(255,255,255,.25); margin-right:24px; }
+    .method-step:last-child { border:0; margin:0; }
+    .method-step .num { color:var(--lime); font:600 13px var(--font-display); }
+    .method-step h3 { font:600 25px var(--font-display); margin:35px 0 12px; }
+    .method-step p { color:rgba(255,255,255,.72); font-size:13px; line-height:1.7; max-width:220px; }
+    /* Plans */
+    .plans { background:var(--ink); color:var(--canvas); }
+    .plans .section-head p { color:rgba(245,242,235,.6); }
+    .plans .eyebrow { color:var(--lime); }
+    .plan-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; align-items:stretch; }
+    .plan { border:1px solid rgba(245,242,235,.22); padding:30px; display:flex; flex-direction:column; min-height:460px; }
+    .plan.featured { background:var(--lime); color:var(--ink); border-color:var(--lime); transform:translateY(-12px); }
+    .plan-tag { font-size:10px; text-transform:uppercase; letter-spacing:.15em; color:var(--lime); font-weight:700; }
+    .featured .plan-tag { color:var(--electric); }
+    .plan h3 { font:600 29px var(--font-display); letter-spacing:-.05em; margin:20px 0 8px; }
+    .plan .desc { color:rgba(245,242,235,.62); font-size:13px; line-height:1.6; min-height:42px; }
+    .featured .desc { color:rgba(23,23,23,.7); }
+    .price { font:600 35px var(--font-display); letter-spacing:-.06em; margin:26px 0 5px; }
+    .price small { font:400 12px var(--font-body); letter-spacing:0; }
+    .plan ul { list-style:none; padding:20px 0; margin:12px 0 25px; border-top:1px solid rgba(245,242,235,.2); flex:1; }
+    .featured ul { border-color:rgba(23,23,23,.2); }
+    .plan li { font-size:12px; padding:7px 0; color:rgba(245,242,235,.78); }
+    .featured li { color:rgba(23,23,23,.8); }
+    .plan li::before { content:"↗"; color:var(--lime); margin-right:9px; }
+    .featured li::before { color:var(--electric); }
+    .plan .btn { width:100%; }
+    .plan .btn.light { background:transparent; border-color:rgba(245,242,235,.35); color:var(--canvas); }
+    .plan.featured .btn { background:var(--ink); border-color:var(--ink); color:var(--canvas); }
+    .plan-footnote { color:rgba(245,242,235,.45); font-size:11px; margin-top:24px; line-height:1.6; }
+    /* CTA */
+    .contact { padding:105px 0; background:var(--coral); }
+    .contact-inner { display:grid; grid-template-columns:1fr .7fr; gap:50px; align-items:end; }
+    .contact h2 { font:600 clamp(48px,7vw,92px)/.9 var(--font-display); letter-spacing:-.08em; margin:15px 0 25px; max-width:800px; }
+    .contact p { max-width:450px; line-height:1.7; color:rgba(23,23,23,.75); }
+    .contact-side { display:flex; flex-direction:column; gap:13px; align-items:flex-start; }
+    .contact-side small { font-size:11px; letter-spacing:.12em; text-transform:uppercase; }
+    /* Footer */
+    footer { background:var(--ink); color:var(--canvas); padding:55px 0 25px; }
+    .footer-top { display:flex; justify-content:space-between; gap:30px; padding-bottom:55px; }
+    .footer-brand p { color:rgba(245,242,235,.55); max-width:260px; font-size:13px; line-height:1.7; }
+    .footer-links { display:flex; gap:65px; }
+    .footer-col { display:flex; flex-direction:column; gap:12px; font-size:12px; color:rgba(245,242,235,.65); }
+    .footer-col strong { color:var(--lime); font-size:10px; letter-spacing:.14em; text-transform:uppercase; margin-bottom:7px; }
+    .footer-col a:hover { color:var(--lime); }
+    .footer-bottom { border-top:1px solid rgba(245,242,235,.18); padding-top:20px; display:flex; justify-content:space-between; color:rgba(245,242,235,.4); font-size:10px; letter-spacing:.05em; }
+    /* Contact modal */
+    .modal { position:fixed; inset:0; z-index:30; display:none; place-items:center; padding:20px; background:rgba(0,0,0,.72); }
+    .modal.open { display:grid; }
+    .modal-box { width:min(560px,100%); max-height:90vh; overflow:auto; background:var(--canvas); padding:32px; position:relative; }
+    .modal-box h2 { font:600 36px var(--font-display); letter-spacing:-.06em; margin:0 0 8px; }
+    .modal-box > p { color:var(--muted); font-size:13px; line-height:1.6; margin-bottom:25px; }
+    .close { position:absolute; right:20px; top:18px; border:0; background:none; font-size:24px; cursor:pointer; }
+    .field { margin:14px 0; }
+    .field label { display:block; font-size:11px; font-weight:700; margin-bottom:7px; }
+    .field input, .field select, .field textarea { width:100%; padding:13px 14px; border:1px solid var(--line); background:transparent; outline:none; border-radius:0; }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color:var(--electric); }
+    .field textarea { min-height:90px; resize:vertical; }
+    .modal-box .btn { width:100%; margin-top:8px; }
+    .form-hint { color:var(--muted); font-size:10px; line-height:1.5; margin-top:12px; }
+    .reveal { opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity:1; transform:none; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; }
+      .reveal { opacity:1; transform:none; }
+    }
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns:1fr .8fr; gap:20px; }
+      .hero { min-height:720px; }
+      .hero-art { min-height:390px; }
+      .service-grid { grid-template-columns:repeat(2,1fr); }
+      .method-grid { grid-template-columns:repeat(2,1fr); row-gap:30px; }
+      .method-step:nth-child(2) { border:0; }
+      .plan { padding:22px; }
+      .footer-links { gap:35px; }
+    }
+    @media (max-width: 680px) {
+      .wrap { width:min(var(--wrap),calc(100% - 36px)); }
+      .section { padding:76px 0; }
+      .section-head { display:block; margin-bottom:32px; }
+      .section-head p { margin-top:18px; }
+      .nav { height:74px; }
+      .menu-btn { display:block; }
+      .nav-links { display:none; position:absolute; top:74px; left:0; right:0; padding:24px; background:var(--ink); flex-direction:column; align-items:flex-start; border-bottom:1px solid rgba(245,242,235,.2); }
+      .nav-links.open { display:flex; }
+      .nav-cta { display:inline-block; }
+      .hero { min-height:auto; padding:135px 0 65px; }
+      .hero-grid { grid-template-columns:1fr; }
+      .hero h1 { font-size:clamp(58px,16vw,88px); }
+      .hero-copy > p { font-size:15px; }
+      .hero-art { min-height:360px; margin-top:10px; }
+      .art-frame { width:78%; height:88%; right:8%; }
+      .art-sticker { width:112px; height:112px; font-size:11px; left:1%; }
+      .hero-index { bottom:0; }
+      .intro-grid { grid-template-columns:1fr; gap:24px; }
+      .intro-foot { align-items:flex-start; flex-direction:column; gap:8px; }
+      .service-grid { grid-template-columns:1fr; }
+      .service-card { min-height:235px; }
+      .work-grid { grid-template-columns:1fr; gap:12px; }
+      .project, .project:nth-child(2), .project:nth-child(3), .project:nth-child(4) { margin:0; min-height:360px; }
+      .method-grid { grid-template-columns:1fr 1fr; }
+      .method-step { margin-right:14px; padding-right:14px; }
+      .method-step:nth-child(2) { border-right:0; }
+      .method-step h3 { margin-top:22px; }
+      .plan-grid { grid-template-columns:1fr; gap:14px; }
+      .plan.featured { transform:none; }
+      .plan { min-height:0; }
+      .contact-inner { grid-template-columns:1fr; gap:24px; }
+      .contact { padding:76px 0; }
+      .footer-top { flex-direction:column; padding-bottom:35px; }
+      .footer-links { justify-content:space-between; gap:18px; }
+      .footer-bottom { flex-direction:column; gap:10px; }
+      .modal-box { padding:25px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="logo" href="#inicio" aria-label="ZIGRA Studio início">ZIGRA<span>.</span><small>CREATIVE MARKETING STUDIO</small></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#metodo">Método</a>
+        <a href="#planos">Planos</a>
+        <a class="nav-cta" href="#contato">Vamos conversar ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="dot"></span> Creative marketing studio</div>
+          <h1>SUA MARCA<br>NÃO PRECISA<br>SEGUIR A <span class="lime">LINHA.</span></h1>
+          <p>Estratégia, criatividade e tecnologia para marcas que querem crescer no digital — sem perder sua personalidade.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contato">Vamos movimentar sua marca <span class="arrow">↗</span></a>
+            <a class="btn outline" href="#projetos">Explorar projetos</a>
+          </div>
+          <div class="hero-note"><span class="dot"></span> Ideias diferentes. Estratégia de verdade.</div>
+        </div>
+        <div class="hero-art" aria-label="Imagem editorial de moda">
+          <div class="art-frame">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85" alt="Editorial de moda com modelo em composição contemporânea">
+          </div>
+          <div class="art-tag">NEW PERSPECTIVES / 001</div>
+          <div class="art-sticker">IDEIAS<br>EM<br>MOVIMENTO<br>✳</div>
+          <div class="hero-index">ZIGRA STUDIO — 01 / 06</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Áreas de atuação">
+      <div class="ticker-track">
+        <span>Brand strategy <b>✳</b></span><span>Creative campaigns <b>✳</b></span><span>Social content <b>✳</b></span><span>Digital experience <b>✳</b></span><span>Brand identity <b>✳</b></span>
+        <span>Brand strategy <b>✳</b></span><span>Creative campaigns <b>✳</b></span><span>Social content <b>✳</b></span><span>Digital experience <b>✳</b></span><span>Brand identity <b>✳</b></span>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="wrap intro-grid reveal">
+        <div class="intro-label eyebrow">01 / Quem somos</div>
+        <div class="intro-copy">
+          <h2>O digital abriu espaço. Nós ajudamos sua marca a <em>ocupar o seu.</em></h2>
+          <p>Estar presente não é o mesmo que se destacar. A ZIGRA combina pensamento estratégico, direção criativa e tecnologia para transformar a comunicação de pequenos negócios em experiências que despertam interesse e geram oportunidades.</p>
+          <p>Trabalhamos lado a lado com marcas que querem profissionalizar sua presença digital, construir relacionamento e crescer com consistência.</p>
+          <div class="intro-foot"><strong>MENOS FÓRMULA. MAIS IDENTIDADE.</strong><span>Estratégia para negócios reais.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicos">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="eyebrow">02 / O que fazemos</div><h2>Um ecossistema criativo para sua marca avançar.</h2></div>
+          <p>Da primeira ideia à análise de resultados, conectamos as etapas do marketing em uma operação integrada.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal"><span class="service-num">01 / BRAND</span><span class="service-icon">↗</span><div><h3>Identidade de Marca</h3><p>Posicionamento, identidade visual, tom de voz e mini-manual para marcas com personalidade.</p></div></article>
+          <article class="service-card reveal"><span class="service-num">02 / CONTENT</span><span class="service-icon">✳</span><div><h3>Gestão Criativa de Conteúdo</h3><p>Planejamento, criação, publicação e relatório todo mês, com linha editorial própria.</p></div></article>
+          <article class="service-card reveal"><span class="service-num">03 / CAMPAIGNS</span><span class="service-icon">◉</span><div><h3>Campanha de Coleção</h3><p>Conceito, direção de arte e imagens (fotos e IA com critério) para lançamentos e datas comerciais.</p></div></article>
+          <article class="service-card reveal"><span class="service-num">04 / DIGITAL</span><span class="service-icon">⌘</span><div><h3>Landing Page e Site</h3><p>Páginas de coleção e institucionais conectadas ao WhatsApp, pensadas para converter.</p></div></article>
+          <article class="service-card reveal"><span class="service-num">05 / GROWTH</span><span class="service-icon">↗</span><div><h3>Gestão de Anúncios</h3><p>Setup e gestão de Meta Ads com testes criativos e leitura de dados.</p></div></article>
+          <article class="service-card reveal"><span class="service-num">00 / COMECE AQUI</span><span class="service-icon">✳</span><div><h3>Diagnóstico de Vitrine Digital</h3><p>Análise do seu Instagram, WhatsApp e link na bio com 10 ações priorizadas. Em 5 dias úteis.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projetos">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="eyebrow">03 / Direção criativa</div><h2>Ideias que ganham forma. Marcas que ganham presença.</h2></div>
+          <p>Uma amostra da linguagem visual que podemos desenvolver para marcas de moda, acessórios e lifestyle.</p>
+        </div>
+        <div class="work-grid">
+          <article class="project reveal"><img src="/4.jpeg" alt="Editorial de moda feminina"><div class="project-info"><div><small>Fashion / Editorial concept</small><h3>New form, new attitude</h3></div><span>↗</span></div></article>
+          <article class="project reveal"><img src="/2.jpeg" alt="Calçado feminino em fotografia de produto"><div class="project-info"><div><small>Footwear / Product campaign</small><h3>Everyday statement</h3></div><span>↗</span></div></article>
+          <article class="project reveal"><img src="/3.jpeg" alt="Bolsa de moda em fotografia editorial"><div class="project-info"><div><small>Accessories / Art direction</small><h3>Details that matter</h3></div><span>↗</span></div></article>
+          <article class="project reveal"><img src="/1.jpeg" alt="Composição editorial de moda"><div class="project-info"><div><small>Fashion / Brand world</small><h3>Beyond the expected</h3></div><span>↗</span></div></article>
+        </div>
+        <p class="work-note">Imagens ilustrativas para apresentação da direção criativa. Não representam clientes ou cases realizados pela ZIGRA.</p>
+      </div>
+    </section>
+
+    <section class="section method" id="metodo">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="eyebrow">04 / Nosso método</div><h2>Criatividade com processo. Estratégia com movimento.</h2></div>
+          <p>Um fluxo de trabalho claro, colaborativo e orientado por objetivos comerciais.</p>
+        </div>
+        <div class="method-grid">
+          <div class="method-step reveal"><span class="num">01</span><h3>Entender</h3><p>Conhecemos a marca, o público, o mercado e os desafios do negócio.</p></div>
+          <div class="method-step reveal"><span class="num">02</span><h3>Criar</h3><p>Transformamos diagnóstico em estratégia, conceito e experiências.</p></div>
+          <div class="method-step reveal"><span class="num">03</span><h3>Ativar</h3><p>Colocamos conteúdo e campanhas em circulação nos canais certos.</p></div>
+          <div class="method-step reveal"><span class="num">04</span><h3>Evoluir</h3><p>Acompanhamos indicadores, aprendemos e otimizamos continuamente.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section plans" id="planos">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="eyebrow">05 / Formas de trabalhar</div><h2>Marketing profissional no tamanho do seu negócio.</h2></div>
+          <p>Planos recorrentes para diferentes momentos de crescimento. O escopo final é definido após um diagnóstico.</p>
+        </div>
+        <div class="plan-grid">
+          <article class="plan reveal">
+            <span class="plan-tag">Para começar</span><h3>Fashion Start</h3><p class="desc">Para profissionalizar a presença digital e criar consistência.</p>
+            <div class="price">R$ 1.190 <small>/ mês</small></div>
+            <ul><li>8 publicações mensais</li><li>4 sequências de Stories</li><li>2 vídeos curtos</li><li>Calendário editorial</li><li>Copywriting e agendamento</li><li>Relatório mensal</li></ul>
+            <a class="btn light" href="#contato" data-plan="Fashion Start">Quero conversar <span class="arrow">↗</span></a>
+          </article>
+          <article class="plan featured reveal">
+            <span class="plan-tag">Mais escolhido · crescimento</span><h3>Fashion Growth</h3><p class="desc">Para marcas que querem ampliar alcance e atrair novos clientes.</p>
+            <div class="price">R$ 1.990 <small>/ mês</small></div>
+            <ul><li>12 publicações mensais</li><li>8 sequências de Stories</li><li>4 vídeos curtos</li><li>Planejamento de campanhas</li><li>Gestão de Meta Ads</li><li>Otimização e relatório</li></ul>
+            <a class="btn" href="#contato" data-plan="Fashion Growth">Quero crescer <span class="arrow">↗</span></a>
+          </article>
+          <article class="plan reveal">
+            <span class="plan-tag">Operação completa</span><h3>Fashion Performance</h3><p class="desc">Para marcas que precisam integrar conteúdo, aquisição e conversão.</p>
+            <div class="price">R$ 3.490 <small>/ mês</small></div>
+            <ul><li>16 publicações mensais</li><li>12 sequências de Stories</li><li>6 vídeos curtos</li><li>Gestão de Meta Ads</li><li>Landing page trimestral</li><li>Análise de conversão</li></ul>
+            <a class="btn light" href="#contato" data-plan="Fashion Performance">Falar com a ZIGRA <span class="arrow">↗</span></a>
+          </article>
+        </div>
+        <p class="plan-footnote">Valores de referência. Verba de mídia, produção presencial, desenvolvimento de e-commerce e serviços adicionais não estão incluídos. Escopo sujeito a diagnóstico e proposta.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="wrap contact-inner">
+        <div class="reveal">
+          <div class="eyebrow">06 / Seu próximo movimento</div>
+          <h2>SUA MARCA TEM MUITO AINDA PARA MOSTRAR.</h2>
+          <p>Conte um pouco sobre o seu negócio. Vamos entender o momento da sua marca e pensar no próximo passo.</p>
+        </div>
+        <div class="contact-side reveal">
+          <small>Vamos tirar a ideia do papel?</small>
+          <button class="btn dark" id="openModal">Começar um projeto <span class="arrow">↗</span></button>
+          <span style="font-size:11px;color:rgba(23,23,23,.65)">Atendimento para marcas de moda e negócios em crescimento.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="logo" href="#inicio">ZIGRA<span>.</span><small>CREATIVE MARKETING STUDIO</small></a>
+          <p>Estratégia, criatividade e tecnologia para marcas em movimento.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col"><strong>Explore</strong><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#metodo">Método</a><a href="#planos">Planos</a></div>
+          <div class="footer-col"><strong>Conecte-se</strong><a href="#contato">Contato</a><a href="#" aria-label="Instagram (adicionar link)">Instagram ↗</a><a href="#" aria-label="LinkedIn (adicionar link)">LinkedIn ↗</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> ZIGRA Studio. Todos os direitos reservados.</span><span>Marcas em movimento.</span></div>
+    </div>
+  </footer>
+
+  <div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="close" id="closeModal" aria-label="Fechar">×</button>
+      <div class="eyebrow" style="color:var(--electric);margin-bottom:12px">Vamos conversar</div>
+      <h2 id="modalTitle">Conte sobre sua marca.</h2>
+      <p>Preencha os dados e prepare uma mensagem para iniciar uma conversa com a ZIGRA.</p>
+      <form id="leadForm">
+        <div class="field"><label for="name">Seu nome</label><input id="name" name="name" required placeholder="Como podemos chamar você?"></div>
+        <div class="field"><label for="business">Nome da marca</label><input id="business" name="business" required placeholder="Nome da sua empresa"></div>
+        <div class="field"><label for="instagram">Instagram ou site</label><input id="instagram" name="instagram" placeholder="@sua marca ou endereço do site"></div>
+        <div class="field"><label for="service">O que sua marca precisa?</label><select id="service" name="service"><option>Marketing integrado</option><option>Social media e conteúdo</option><option>Campanhas criativas</option><option>Tráfego pago</option><option>Site ou e-commerce</option><option>Quero um diagnóstico</option></select></div>
+        <div class="field"><label for="message">Conte um pouco sobre seu momento</label><textarea id="message" name="message" placeholder="Quais são seus objetivos e desafios?"></textarea></div>
+        <button class="btn dark" type="submit">Preparar mensagem ↗</button>
+        <div class="form-hint">Demonstração: configure o número de WhatsApp da agência no código antes de publicar. Nenhum dado é enviado ou armazenado por esta página.</div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.textContent = open ? '×' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰';
+    }));
+
+    const modal = document.getElementById('contactModal');
+    const openModal = () => modal.classList.add('open');
+    const closeModal = () => modal.classList.remove('open');
+    document.getElementById('openModal').addEventListener('click', openModal);
+    document.getElementById('closeModal').addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+    document.querySelectorAll('[data-plan]').forEach(link => link.addEventListener('click', () => {
+      const plan = link.getAttribute('data-plan');
+      document.getElementById('service').value = 'Marketing integrado';
+      document.getElementById('message').value = 'Tenho interesse no plano ' + plan + '. Gostaria de conversar sobre a contratação.';
+      openModal();
+    }));
+
+    document.getElementById('leadForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const data = new FormData(e.currentTarget);
+      const message = [
+        'Olá, ZIGRA Studio! Gostaria de conversar sobre um projeto.',
+        '',
+        'Nome: ' + data.get('name'),
+        'Marca: ' + data.get('business'),
+        'Instagram/site: ' + (data.get('instagram') || 'Não informado'),
+        'Necessidade: ' + data.get('service'),
+        'Mensagem: ' + (data.get('message') || 'Gostaria de um diagnóstico.')
+      ].join('\n');
+      const whatsappNumber = '5500000000000'; // Substitua pelo número oficial: 55 + DDD + telefone.
+      if (whatsappNumber === '5500000000000') {
+        alert('Formulário funcionando. Para ativar o envio, configure o número de WhatsApp da agência no arquivo HTML.');
+        return;
+      }
+      window.open('https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(message), '_blank', 'noopener');
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
