@@ -1,0 +1,108 @@
+{
+  "color": {
+    "carvao": {
+      "hex": "#171717",
+      "rgb": "23,23,23",
+      "cmyk_aprox": "72,66,65,80",
+      "pantone_aprox": "Black 6 C (validar com prova)",
+      "papel": "Base, contraste, sofisticação",
+      "proporcao": "~35%"
+    },
+    "offwhite": {
+      "hex": "#F5F2EB",
+      "rgb": "245,242,235",
+      "cmyk_aprox": "3,4,7,0",
+      "pantone_aprox": "11-0602 TCX / Warm Gray 1 C a 30% (validar)",
+      "papel": "Respiro, fundos editoriais",
+      "proporcao": "~30%"
+    },
+    "lime": {
+      "hex": "#B7F34A",
+      "rgb": "183,243,74",
+      "cmyk_aprox": "32,0,82,0",
+      "pantone_aprox": "375 C (validar)",
+      "papel": "Movimento, destaque, CTA",
+      "proporcao": "~15%"
+    },
+    "roxo": {
+      "hex": "#6655F5",
+      "rgb": "102,85,245",
+      "cmyk_aprox": "72,71,0,0",
+      "pantone_aprox": "2725 C (validar)",
+      "papel": "Tecnologia, IA, LAB",
+      "proporcao": "~10%"
+    },
+    "coral": {
+      "hex": "#FF705D",
+      "rgb": "255,112,93",
+      "cmyk_aprox": "0,68,63,0",
+      "pantone_aprox": "170 C (validar)",
+      "papel": "Venda, calor, campanhas",
+      "proporcao": "~10%"
+    }
+  },
+  "font": {
+    "display": "Space Grotesk",
+    "text": "DM Sans"
+  },
+  "type_scale_px": {
+    "display": [
+      96,
+      160
+    ],
+    "h1": 56,
+    "h2": 32,
+    "h3": 24,
+    "kicker": 13,
+    "body": 16,
+    "caption": 13,
+    "ui": 14
+  },
+  "tracking": {
+    "display": "-0.05em",
+    "h1": "-0.04em",
+    "h2": "-0.02em",
+    "kicker": "0.14em",
+    "body": "0"
+  },
+  "leading": {
+    "display": 0.92,
+    "h1": 1.05,
+    "h2": 1.15,
+    "body": 1.5,
+    "caption": 1.38
+  },
+  "space_px": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "radius": {
+    "button": "999px",
+    "card": "0px",
+    "image": "0px"
+  },
+  "angle": {
+    "barra_diagonal": "-15deg"
+  },
+  "layout": {
+    "max_width": "1240px",
+    "feed_1080x1350": {
+      "margem": 80,
+      "colunas": 6,
+      "gutter": 24
+    },
+    "story_1080x1920": {
+      "margem_lateral": 80,
+      "area_segura_topo": 250,
+      "area_segura_base": 340
+    }
+  }
+}
