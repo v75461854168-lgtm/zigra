@@ -3,7 +3,7 @@
 **Original preservado:** `site-atual-original/index.html`
 **Versão corrigida:** `site-v2/index.html` (+ `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`)
 
-> Não foi feito nenhum deploy. Para publicar, substitua o `index.html` no projeto da Vercel e envie também os arquivos de favicon. As imagens `/1.jpeg` a `/4.jpeg` usadas pelo site existem no deploy atual e **não estão** nesta pasta (equivalem às imagens de `07-ASSETS/imagens-geradas/pecas-gemini-originais/1–4.jpeg`).
+> Não foi feito nenhum deploy. Para publicar, substitua o `index.html` no projeto da Vercel e envie também os arquivos de favicon. As imagens `/1.jpeg` a `/4.jpeg` usadas pelo site existem no deploy atual e **não estão** nesta pasta (provavelmente as mesmas de `07-ASSETS/imagens-geradas/pecas-gemini-originais/1–4.jpeg`).
 
 ## Aplicadas na v2
 
