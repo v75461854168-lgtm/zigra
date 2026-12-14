@@ -42,6 +42,10 @@ Toda a reorganização foi feita com `git mv`: o histórico está preservado, e 
 
 Salvar em `07-ASSETS/imagens-geradas/nano-banana/AAAA-MM/`, com o prompt ao lado (ver `03-CONTENT/lab/GUIA_NANO_BANANA.md`). Origem: PRÓPRIO-IA.
 
+| Lote | Conteúdo | Status |
+|---|---|---|
+| `2026-12/` | 15 originais em `originais/` (sem alteração) + 14 recortes nos tamanhos dos templates, cada um com `_prompt.txt` | 10 aprovadas · 2 aprovadas com ajuste · 1 provisória (11 Serviço) · 2 reprovadas (04, 12), mantidas só como registro. Avaliação: `03-CONTENT/lab/avaliacao-2026-12/` |
+
 ## Pastas vazias reservadas
 
 `07-ASSETS/fotografias/`: reservada para **fotos reais** (ensaios próprios ou de clientes com autorização de uso de imagem por escrito).

@@ -27,6 +27,7 @@ Ordem = prioridade. Itens **bloqueantes** impedem o lançamento.
 - [ ] Ler a plataforma de marca e marcar o que for **falso** sobre o estúdio (persona e diferenciais são hipóteses)
 - [ ] **Testar no site publicado** o formulário (deve abrir o WhatsApp (62) 99553-1398), o link do Instagram e os preços dos planos (R$ 1.490 / 2.490 / 3.990). Se falhar, publicar `05-CANAIS/website/site-atual-contatos/`
 - [ ] Confirmar a origem dos 19 JPG em `05-CANAIS/website/site-atual-original/`
+- [ ] **Imagens do lote 12/2026:** gerar 04 v2 (A/B/C, com a sandália aprovada anexada), 12 v2 (LUME), 14 e S2, e editar o 11. Prompts em `03-CONTENT/lab/avaliacao-2026-12/AVALIACAO_IMAGENS_2026-12.md`, seção 4
 - [ ] Revisar os termos de uso do Nano Banana/Gemini para uso comercial e da ferramenta usada nas imagens `ia-*.jpg` do portfólio
 
 ## Ações externas NÃO executadas (exigem sua autorização)

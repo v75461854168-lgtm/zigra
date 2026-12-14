@@ -70,8 +70,9 @@ Uso: peças de campanha, produto em destaque. A imagem ocupa a **parte de baixo*
 
 **PROMPT PRONTO**
 ```
-Still de produto comercial de moda: [sandália de salto bloco em couro caramelo] apoiada sobre um bloco geométrico coral, fundo coral #FF705D liso. Flash de estúdio duro, frontal-lateral, criando sombra recortada e marcada em diagonal. Ângulo de três quartos, lente 100 mm macro, produto nítido e centralizado na metade inferior. Sombra em carvão #171717, um único reflexo verde-lima #B7F34A na borda do bloco. Cores saturadas, acabamento publicitário limpo, couro com textura real. Proporção 5:4 horizontal. Sem texto, sem letras, sem logotipos, sem marca d'água.
+Use a sandália da imagem anexada como referência exata de produto: mesmo modelo, mesmas tiras e mesmo tom caramelo. Still de produto comercial de moda: um único pé de [sandália de tiras em couro caramelo fosco, com salto bloco baixo e largo], em pé e apoiado normalmente sobre um bloco geométrico coral, fundo coral #FF705D liso. Não é scarpin, não tem salto agulha, não é verniz, não é vermelha. Flash de estúdio duro, frontal-lateral, com sombra recortada e marcada em diagonal. Ângulo de três quartos, lente 100 mm macro, produto nítido na metade inferior do quadro e metade superior vazia. Sombra em carvão #171717 e um único reflexo verde-lima #B7F34A na borda do bloco. Couro com textura real. Proporção 5:4 horizontal. Sem texto, sem letras, sem logotipos, sem marca d'água.
 ```
+> **v2 (avaliação 12/2026):** o v1 gerou um scarpin vermelho de verniz. Anexe a sandália aprovada (`07-ASSETS/imagens-geradas/nano-banana/2026-12/zigra_S4-story_sandalia-degrau-coral_v01.jpg`) como referência e mantenha as frases negativas.
 
 ### 05 · LAB — Capa experimental — *Digital Experimental*
 Uso: IA, bastidor, experimento. O título fica no topo; o objeto pode ocupar o centro e a base.
@@ -141,8 +142,9 @@ Uso: Diagnóstico de Vitrine Digital e outros serviços. Fundo carvão, destaque
 
 **PROMPT PRONTO**
 ```
-Cena comercial de trabalho criativo: mãos de uma mulher segurando um celular com tela desfocada e anotando em um caderno, ao lado de amostras de tecido e uma cartela de cores, sobre uma mesa carvão #171717. Luz de mesa direcional vinda da direita, contraste médio. Plano fechado, ângulo de 45 graus de cima, lente 50 mm, cena concentrada na metade direita, metade esquerda escura e vazia. Um único elemento verde-lima #B7F34A, um marcador sobre o caderno. Mãos naturais, com cinco dedos e proporções reais. Proporção 4:5 vertical. Sem texto, sem letras, sem escrita legível no caderno, sem logotipos, sem marca d'água.
+Cena comercial de trabalho criativo: mãos de uma mulher segurando um celular com tela desfocada e anotando em um caderno, ao lado de amostras de tecido em off-white, areia e coral e de uma cartela com apenas cinco tons (carvão, off-white, verde-lima, roxo-azulado e coral), sobre uma mesa carvão #171717. Nenhuma outra cor nos objetos. Luz de mesa direcional vinda da direita, contraste médio. Plano fechado, ângulo de 45 graus de cima, lente 50 mm, cena concentrada na metade direita, metade esquerda escura e vazia. Um único elemento verde-lima #B7F34A, um marcador sobre o caderno (verde-lima, não amarelo). Mãos naturais, com cinco dedos e proporções reais. Proporção 4:5 vertical. Sem texto, sem letras, sem escrita legível no caderno, sem logotipos, sem marca d'água.
 ```
+> **v2 (avaliação 12/2026):** o v1 trouxe cartela multicolorida, tecidos azul e roxo e marcador amarelo. Se a imagem já estiver boa, prefira editar em vez de gerar de novo (`avaliacao-2026-12/AVALIACAO_IMAGENS_2026-12.md`, seção 4.2).
 
 ### 12 · Apresentação de projeto — *Editorial Fashion*
 Uso: CASES. A imagem ocupa o **topo** (1080×900); o texto fica embaixo, sobre o off-white.
@@ -158,8 +160,9 @@ Uso: CASES. A imagem ocupa o **topo** (1080×900); o texto fica embaixo, sobre o
 
 **PROMPT PRONTO**
 ```
-Fotografia editorial de produto de moda: [uma bolsa de couro estruturada] sobre um pedestal de pedra clara, com uma peça de linho pendurada desfocada ao fundo. Luz natural suave vinda de cima à esquerda, sombra curta e macia. Plano médio, ângulo levemente baixo, lente 85 mm, produto centralizado e nítido. Paleta off-white #F5F2EB e areia, com um único acento em [verde-oliva]. Sofisticado, silencioso, textura real do couro. Proporção 5:4 horizontal. Sem texto, sem letras, sem logotipos, sem etiquetas de marca, sem marca d'água.
+Fotografia editorial real de produto de moda, sem colagem e sem textura pintada: [uma bolsa de couro estruturada em tom areia] sobre um pedestal de pedra clara lisa. Fundo de parede off-white #F5F2EB liso, com uma peça de linho desfocada ao fundo. Luz natural suave vinda de cima à esquerda, sombra curta e macia. Plano médio, ângulo levemente baixo, lente 85 mm, produto centralizado e nítido. Paleta off-white e areia, com um único acento pequeno em [cor da marca do projeto] no próprio produto. Sofisticado, silencioso, textura real do couro. Proporção 5:4 horizontal. Sem texto, sem letras, sem logotipos, sem etiquetas de marca, sem marca d'água.
 ```
+> **v2 (avaliação 12/2026):** o v1 virou colagem verde-oliva. Para o LUME (grade, post 9), use a versão com a ferragem em close da `AVALIACAO_IMAGENS_2026-12.md`, seção 4.4.
 
 ### 13 · Depoimento — *sem imagem gerada*
 **Não gere imagem por IA.** Use só texto real e autorizado. Se houver foto, ela deve ser **real e autorizada** pela cliente.
@@ -305,6 +308,8 @@ Fotografia editorial de moda horizontal: modelo feminina em alfaiataria carvão 
 
 ## Ajustes rápidos quando a imagem sai errada
 
+> Primeiro lote avaliado: `avaliacao-2026-12/AVALIACAO_IMAGENS_2026-12.md` (o que funcionou, o que falhou e por quê).
+
 | Problema | Acrescente ao prompt |
 |---|---|
 | Apareceu texto ou letra | "a imagem não deve conter nenhuma letra, palavra, número ou símbolo" |
@@ -313,3 +318,6 @@ Fotografia editorial de moda horizontal: modelo feminina em alfaiataria carvão 
 | Mãos ou pés deformados | "anatomia correta, cinco dedos, proporções naturais"; ou reenquadre para esconder |
 | Imagem com "cara de IA" | "fotografia real, textura de pele e tecido natural, pequenas imperfeições, grão de filme sutil" |
 | Inconsistência entre posts | envie a imagem aprovada anterior como referência: "mantenha a mesma luz, paleta e estilo desta imagem" |
+| Produto trocado por outro "mais publicitário" (ex.: sandália virou scarpin) | descreva o produto em detalhe + o que ele **não** é ("não é scarpin, não é verniz") + anexe uma imagem aprovada do produto |
+| Virou colagem ou pintura em vez de foto | "fotografia editorial real, sem colagem e sem textura pintada" e tire cores de fundo que não sejam da paleta |
+| Objetos de cena em cores fora da paleta | liste as cores permitidas para cada objeto: "cartela só com carvão, off-white, verde-lima, roxo-azulado e coral" |

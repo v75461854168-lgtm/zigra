@@ -1,0 +1,6 @@
+Ferramenta: Nano Banana (Google Gemini) · gerada em 12/2026 · imagem conceitual gerada por IA
+Modelo: R1 · Capa de Reels THINKS — *Editorial Fashion*
+Fonte: 03-CONTENT/lab/PROMPTS_POR_POSTAGEM.md
+Prompt (versão do arquivo; se o texto colado no Nano Banana foi outro, substitua aqui):
+
+Retrato editorial de moda: mulher brasileira de cerca de 35 anos, olhando para fora do quadro em posição pensativa, vestindo camisa off-white, sobre fundo carvão #171717. Luz lateral suave vinda da janela à esquerda, metade do rosto na sombra. Plano médio, rosto no centro exato do quadro, lente 85 mm. Acento discreto: brinco verde-lima #B7F34A. Topo e base com fundo liso. Proporção 9:16 vertical. Sem texto, sem letras, sem logotipos, sem marca d'água.
