@@ -24,6 +24,8 @@ Escreva em português ou em inglês, como funcionar melhor. Mantenha o mesmo mod
 
 ## 3. Prompts-base por linguagem
 
+> Prompts completos para cada modelo de postagem (feed, Stories, Reels, apresentação) e para a grade inicial: `PROMPTS_POR_POSTAGEM.md`.
+
 **Editorial Fashion** (THINKS, institucional)
 > Retrato editorial de moda, mulher brasileira de 30 anos vestindo [peça], fundo de estúdio off-white liso, luz natural lateral suave vinda da janela, sombras longas, enquadramento de meio corpo, lente 85 mm, tons neutros com um detalhe em verde-lima, textura de filme sutil, proporção 4:5, sem texto, sem letras, sem logotipos.
 

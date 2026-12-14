@@ -1,0 +1,6 @@
+Ferramenta: Nano Banana (Google Gemini) · gerada em 12/2026 · imagem conceitual gerada por IA
+Modelo: P1 · Capa de apresentação / banner — *Editorial Fashion*
+Fonte: 03-CONTENT/lab/PROMPTS_POR_POSTAGEM.md
+Prompt (versão do arquivo; se o texto colado no Nano Banana foi outro, substitua aqui):
+
+Fotografia editorial de moda horizontal: modelo feminina em alfaiataria carvão caminhando da esquerda para a direita em um estúdio off-white #F5F2EB, posicionada no terço direito do quadro. Luz lateral dura vinda da esquerda, sombra longa e diagonal no chão. Plano inteiro, lente 50 mm, câmera na altura do quadril. Os dois terços da esquerda ficam vazios, para o título. Acento: faixa de luz verde-lima #B7F34A na parede. Proporção 16:9 horizontal. Sem texto, sem letras, sem logotipos, sem marca d'água.

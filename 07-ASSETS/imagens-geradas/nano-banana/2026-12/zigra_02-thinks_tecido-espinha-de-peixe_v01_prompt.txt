@@ -1,0 +1,6 @@
+Ferramenta: Nano Banana (Google Gemini) · gerada em 12/2026 · imagem conceitual gerada por IA
+Modelo: 02 · THINKS — Capa de carrossel — *Editorial Fashion* (opcional: o modelo é tipográfico)
+Fonte: 03-CONTENT/lab/PROMPTS_POR_POSTAGEM.md
+Prompt (versão do arquivo; se o texto colado no Nano Banana foi outro, substitua aqui):
+
+Macro fotográfico de tecido de alfaiataria em tons carvão e grafite, vista de cima, com uma única dobra marcada cruzando o quadro em diagonal suave, inclinada cerca de 15 graus. Luz rasante vinda de cima à esquerda revelando a textura da trama. Aresta da dobra levemente iluminada em off-white. Imagem escura, calma e uniforme, com muito espaço livre para tipografia por cima. Proporção 4:5 vertical. Sem texto, sem letras, sem logotipos, sem marca d'água.
