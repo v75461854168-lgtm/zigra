@@ -61,3 +61,14 @@
 - **Mensal (30 min):** atualizar `STATUS_DO_PROJETO.md`, a aba KPIs e a seção 2 deste relatório.
 - **Mudança de marca:** qualquer alteração em logo, paleta ou nomes passa por `02-BRANDING/sistema-visual/zigra-tokens.json` primeiro e depois regenera os arquivos via `_src/`.
 - **Versão:** manual v2 → v2.1 após D-01.
+
+## 6. Atualização de 14/12/2026 (decisões do usuário)
+
+| Item | Efeito |
+|---|---|
+| D-01 aprovado | Sistema visual e manual: 4 → **5 (validado)**. Manual passa a v2.1 |
+| D-04 (Instagram, WhatsApp, site mantido) | Contatos inseridos em: apresentação, portfólio, proposta, manual, assinatura, site (`site-atual-contatos/`). Comercial: 3 → **3,5** (falta D-02) |
+| D-06 Brasil, remoto | Google Business despriorizado; prospecção sem critério geográfico |
+| Nano Banana | Guia de produção criado; regras de "imagem sem texto" e fidelidade de produto mantidas |
+| Planilha revisada pelo usuário | **Erro encontrado e corrigido:** a linha "Cabe na capacidade?" apontava para uma célula vazia (`Premissas!B14`) e mostrava "NÃO" para todos os planos. Corrigido para `B16`: o Start (~25,8 h) cabe nas ~36,4 h faturáveis; Growth e Performance não |
+| Divergência aberta | A planilha revisada usa **14 h/semana** e preços de referência de R$ 1.490 / 2.490 / 3.990, mas a arquitetura de serviços, o plano de lançamento e o deck ainda usam 5 h/semana e R$ 1.190 / 1.990 / 3.490. Aguardando a confirmação do usuário para propagar |

@@ -346,14 +346,14 @@ notes(s, "Feche com uma pergunta de agenda: 'Podemos marcar a conversa de 20 min
 s = new(INK)
 s.shapes.add_picture(ROOT + "/02-BRANDING/logotipos/png/zigra-vertical-cor-fundo-escuro-2000px.png", Inches(4.9), Inches(1.2), height=Inches(3.2))
 diag_bar(s, Inches(8.8), Inches(1.0), Inches(5), LIME)
-contacts = [("WhatsApp", "[definir — D-04]"), ("E-mail", "[definir — D-04]"), ("Instagram", "[definir — D-04]"), ("Site", "[definir — D-04]")]
+contacts = [("WhatsApp", "(62) 99553-1398"), ("Instagram", "@zigramarketing"), ("Site", "zigra-vert.vercel.app")]
 for i, (a, b) in enumerate(contacts):
-    x = M + i * Inches(3.07)
-    box(s, x, Inches(5.3), Inches(2.9), Emu(12700), LIME)
-    text(s, x, Inches(5.45), Inches(2.9), Inches(0.3), a.upper(), size=10, bold=True, color=LIME)
-    text(s, x, Inches(5.8), Inches(2.9), Inches(0.4), b, size=15, color=PAPER)
+    x = M + i * Inches(4.1)
+    box(s, x, Inches(5.3), Inches(3.8), Emu(12700), LIME)
+    text(s, x, Inches(5.45), Inches(3.8), Inches(0.3), a.upper(), size=10, bold=True, color=LIME)
+    text(s, x, Inches(5.8), Inches(3.8), Inches(0.4), b, size=15, color=PAPER)
 text(s, M, Inches(6.75), Inches(12), Inches(0.4), "Marcas em movimento.", size=16, font=DISP, bold=True, color=PAPER)
-notes(s, "Substitua os campos de contato quando os canais estiverem criados (decisão D-04).")
+notes(s, "Contatos oficiais (D-04). O WhatsApp é o canal principal de fechamento. Inclua o e-mail profissional quando for criado.")
 
 out = ROOT + "/04-COMERCIAL/apresentacao/ZIGRA_Apresentacao_Comercial.pptx"
 prs.save(out); print("ok", n, "slides")

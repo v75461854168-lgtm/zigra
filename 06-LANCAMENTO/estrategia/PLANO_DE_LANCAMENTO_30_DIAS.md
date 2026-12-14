@@ -1,7 +1,7 @@
 # ZIGRA — Plano de lançamento de 30 dias
 
 > **Status:** RECOMENDAÇÃO. O calendário usa as semanas S1 a S4 de forma relativa; o **Dia 1** é definido por você.
-> **Pré-requisitos (bloqueantes):** D-01 logo aprovado · D-04 contatos definidos (WhatsApp, @, e-mail) · D-02 valor do Diagnóstico.
+> **Pré-requisitos:** ✅ D-01 logo aprovado · ✅ D-04 Instagram @zigramarketing, WhatsApp (62) 99553-1398, site mantido (e-mail pendente, não bloqueia) · ✅ D-06 Brasil, remoto · ⏳ **D-02 valor do Diagnóstico (único bloqueio restante)**.
 > **Arquivos:** `../cronograma/ZIGRA_Lancamento_30_dias.xlsx` (calendário, prospecção/CRM e KPIs) · `../calendario-editorial/zigra-lancamento.ics` (16 lembretes, importável em qualquer agenda). Ambos usam **04/01/2027 como Dia 1 de exemplo**: troque em `Calendário!B1` e regenere o .ics com `python3 calendario-editorial/build_ics.py AAAA-MM-DD`.
 
 ## 1. Objetivo
@@ -65,9 +65,9 @@ Critérios (pelo menos 3 de 5):
 2. Entre 1 mil e 20 mil seguidores (tem tração, mas não tem agência).
 3. Posta, mas sem identidade visual consistente.
 4. Vende pelo direct/WhatsApp ou tem loja virtual pequena.
-5. Está próxima (cidade/região), o que facilita a conversa presencial (D-06).
+5. Vende ou entrega para outras cidades (loja online, envio pelos Correios). Essas marcas já compram serviços a distância, e a ZIGRA atende o Brasil inteiro de forma remota (D-06).
 
-Fontes: rede pessoal, feiras e bazares autorais, hashtags locais de moda, "seguidos por" de marcas parecidas.
+Fontes: rede pessoal, hashtags de moda autoral e de boutiques (#modaautoral, #boutiqueonline, #lojademoda + nome do estado), "seguidos por" de marcas parecidas, perfis de feiras e bazares autorais. Conversas de 20 min por **chamada de vídeo** (Google Meet ou WhatsApp).
 
 Regras: **mensagem personalizada** (citar algo real do perfil da marca), nada de mensagem em massa, no máximo 1 follow-up sem resposta além do D+10. Respeitar quem disser não.
 
@@ -98,7 +98,7 @@ As metas são hipóteses de planejamento, não promessas. No dia 30, as taxas re
 
 | Risco | Mitigação |
 |---|---|
-| Lançar com contatos placeholder | Bloqueio: não publicar sem D-04 |
+| Site publicado ainda com o WhatsApp fictício | Testar o formulário antes da S2; se falhar, publicar `site-atual-contatos/` |
 | Portfólio conceitual lido como real | Rótulo em toda peça e legenda |
 | Fechar mais do que cabe | Limite de 1 plano recorrente (D-03); lista de espera |
 | Peças de IA com erros | Checklist do manual antes de publicar |

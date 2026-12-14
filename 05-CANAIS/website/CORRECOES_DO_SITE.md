@@ -1,29 +1,38 @@
-# Site institucional — correções
+# Site institucional: situação e correções
 
-**Original preservado:** `site-atual-original/index.html`
-**Versão corrigida:** `site-v2/index.html` (+ `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`)
+**Decisão (14/12/2026):** o site publicado em **https://zigra-vert.vercel.app/** está pronto e **será mantido**. Nenhum deploy foi feito por este projeto.
 
-> Não foi feito nenhum deploy. Para publicar, substitua o `index.html` no projeto da Vercel e envie também os arquivos de favicon. As imagens `/1.jpeg` a `/4.jpeg` usadas pelo site existem no deploy atual e **não estão** nesta pasta (provavelmente as mesmas de `07-ASSETS/imagens-geradas/pecas-gemini-originais/1–4.jpeg`).
-
-## Aplicadas na v2
-
-| # | Correção | Motivo |
+| Pasta | O que é | Uso |
 |---|---|---|
-| 1 | "Growth & Intelligence" substituído por **Diagnóstico de Vitrine Digital** (oferta de entrada) | Serviço sem capacidade de entrega hoje (C-12); falta porta de entrada de baixo risco |
-| 2 | Nomes dos serviços alinhados à arquitetura v2 (Identidade de Marca, Gestão Criativa de Conteúdo, Campanha de Coleção, Landing Page e Site, Gestão de Anúncios) | Contradição site × apresentação (C-07) |
-| 3 | Rótulos do método sem termos em inglês (DISCOVER/CREATE…) | Método único em PT: Entender → Criar → Ativar → Evoluir (C-06) |
-| 4 | Fashion Start: "Stories comerciais" → "4 sequências de Stories" | Escopo verificável (C-08) |
-| 5 | Favicon vetorial novo vinculado no `<head>` | O antigo embutia PNG (C-03) |
-| 6 | Letreiro: "Performance" → "Brand identity" | Coerência com a oferta ativa |
+| `site-atual-original/` | Código do site como estava no repositório | Preservado, intocado |
+| `site-atual-contatos/` | **Original + contatos oficiais**. Só 3 linhas mudam (ver abaixo) | Usar **somente se** o site publicado ainda tiver o número fictício |
+| `site-v2/` | Proposta de revisão (nomes de serviço, Diagnóstico, favicon) + contatos | Opcional, apenas como referência. Não substitui o site atual |
 
-## Pendentes (dependem de você)
+## 1. Verificação necessária (você, 2 minutos)
 
-| # | Pendência | Onde no código | Decisão |
-|---|---|---|---|
-| P1 | Número oficial do WhatsApp (`5500000000000`) | `const whatsappNumber` (linha 462) | D-04 |
-| P2 | Links do Instagram e do LinkedIn (`href="#"`) | rodapé, "Conecte-se" | D-04 |
-| P3 | Preços dos planos | seção `#planos` | D-02 (manter "valores de referência" até validar) |
-| P4 | Imagem do hero vem do Unsplash (banco de imagens, licença permite uso, mas não é ativo próprio) | `<img src="https://images.unsplash.com/...">` | Recomendação: trocar por `ia-editorial.jpg` com crédito "imagem conceitual gerada por IA" |
-| P5 | Página/seção de Projetos com o portfólio conceitual | seção `#projetos` | Recomendação: linkar o PDF `04-COMERCIAL/portfolio/ZIGRA_Portfolio_Conceitual.pdf` |
-| P6 | Aviso de demonstração do formulário | `.form-hint` | Remover depois de configurar o número |
-| P7 | Domínio próprio (hoje em `vercel.app`) | DNS | D-04 |
+O código do repositório tem o WhatsApp fictício `5500000000000` e os links de Instagram e LinkedIn vazios (`href="#"`). Não consegui abrir o site publicado (a rede desta sessão bloqueia o endereço), então **não sei se a versão publicada já foi corrigida**.
+
+Teste no site publicado:
+1. Preencha o formulário de contato e envie: deve abrir o WhatsApp **(62) 99553-1398**.
+2. No rodapé, clique em "Instagram ↗": deve abrir **@zigramarketing**.
+
+Se os dois funcionarem, **não há nada a fazer**. Se não, publique `site-atual-contatos/index.html` no lugar do atual.
+
+## 2. O que muda em `site-atual-contatos/` (diferença mínima)
+
+| Linha | Antes | Depois |
+|---|---|---|
+| 393 (rodapé) | Instagram `href="#"` · LinkedIn `href="#"` | Instagram → `instagram.com/zigramarketing` · LinkedIn trocado por **WhatsApp ↗** (`wa.me/5562995531398`), porque não há perfil de LinkedIn definido |
+| 413 (aviso do formulário) | "Demonstração: configure o número…" | "Ao enviar, você será direcionado ao WhatsApp da ZIGRA com a mensagem pronta. Nenhum dado é armazenado por esta página." |
+| 459 (script) | `whatsappNumber = '5500000000000'` | `whatsappNumber = '5562995531398'` |
+
+Todo o resto (textos, preços, imagens, layout) fica idêntico ao original.
+
+## 3. Sugestões opcionais (não obrigatórias)
+
+Ficam registradas para quando quiser revisar o site. Já estão aplicadas em `site-v2/`:
+- Trocar o serviço "Growth & Intelligence" pelo **Diagnóstico de Vitrine Digital**, a oferta de entrada.
+- Alinhar os nomes dos serviços com a apresentação comercial (C-07).
+- Usar o favicon vetorial novo.
+- Revisar os preços da seção `#planos` depois de D-02. A planilha revisada usa R$ 1.490 / 2.490 / 3.990.
+- Trocar a foto do hero, que vem do Unsplash, por uma imagem própria gerada no Nano Banana.

@@ -38,6 +38,10 @@ Toda a reorganização foi feita com `git mv`: o histórico está preservado, e 
 | Imagens do portfólio conceitual (`ia-*.jpg`) | `04-COMERCIAL/portfolio/assets/` | PRÓPRIO-IA (`ia-boutique-recorte` = recorte de uma peça Gemini original, sem o logo antigo) |
 | Fontes Instrument Serif e Anton (marcas fictícias do portfólio) | embutidas no PDF do portfólio | TERCEIROS sob OFL |
 
+## Imagens novas (Nano Banana)
+
+Salvar em `07-ASSETS/imagens-geradas/nano-banana/AAAA-MM/`, com o prompt ao lado (ver `03-CONTENT/lab/GUIA_NANO_BANANA.md`). Origem: PRÓPRIO-IA.
+
 ## Pastas vazias reservadas
 
 `07-ASSETS/fotografias/`: reservada para **fotos reais** (ensaios próprios ou de clientes com autorização de uso de imagem por escrito).

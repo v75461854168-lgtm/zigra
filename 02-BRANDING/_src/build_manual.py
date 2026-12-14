@@ -76,7 +76,7 @@ add("", "03 Símbolo — construção", f'''
 <div style="position:absolute;left:64px;top:210px;width:560px" class="p">
 <p>Um Z sólido e inclinado (a estrutura) acompanhado por dois ecos que saíram do eixo (o movimento): <b style="color:#6655F5">roxo</b> à esquerda, <b style="color:#5f7f1f">lime</b> à direita, e um <b style="color:#FF705D">corte coral</b> que atravessa a letra.</p>
 <p>Desenho reconstruído em vetor a partir dos arquivos originais gerados por IA, que tinham variações entre si. Esta é a <b>única versão oficial</b>; não redesenhe.</p>
-<div class="warn">Status: <b>DEPENDE DE VALIDAÇÃO (D-01)</b>. A geometria preserva os elementos originais (Z sólido, traços roxo, coral e lime), mas simplifica o desenho para garantir reprodução em qualquer tamanho.</div></div>
+<div class="warn">Status: <b>APROVADO (D-01, dez/2026)</b>. A geometria preserva os elementos originais (Z sólido, traços roxo, coral e lime), mas simplifica o desenho para garantir reprodução em qualquer tamanho.</div></div>
 <div style="position:absolute;left:700px;top:150px">{construction}</div>''')
 
 add("", "04 Versões do logotipo", f'''
@@ -208,7 +208,7 @@ add("dark", "13 Linguagens e fotografia", f'''
 add("", "14 IA", '''
 <div class="disp" style="position:absolute;left:64px;top:120px;font-size:84px;width:820px">IA produz possibilidades. Direção criativa transforma em campanhas.</div>
 <div style="position:absolute;left:940px;top:130px;width:596px" class="p">
-<div class="kick c-coral">Fluxo em 7 etapas</div>
+<div class="kick c-coral">Fluxo em 7 etapas · ferramenta oficial: Nano Banana (Google)</div>
 <ol style="padding-left:22px;line-height:1.7"><li>Objetivo e canal</li><li>Conceito e referências</li><li>Prompt e direção (luz, enquadramento)</li><li>Alternativas de imagem/vídeo</li><li>Seleção e pós-produção</li><li><b>Validação de fidelidade</b></li><li>Adaptação 4:5 · 9:16 · 16:9</li></ol>
 <div class="kick c-coral" style="margin-top:18px">Aprovação obrigatória</div>
 <p class="sm">☐ Produto real preservado (cor, textura, caimento, proporção, estampa)<br>☐ <b>Nenhum texto gerado pela IA</b>: a tipografia entra no template<br>☐ Sem mãos/objetos deformados · luz coerente<br>☐ Dentro de uma linguagem e da paleta<br>☐ Identificada como "imagem conceitual gerada por IA" quando não for trabalho real</p></div>
@@ -248,10 +248,10 @@ add("", "18 Aplicações — comercial", f'''
 <div style="position:absolute;left:64px;top:210px;width:460px">
 <div style="width:460px;height:290px;background:#171717;color:#F5F2EB;padding:28px;position:relative;overflow:hidden">
 <img src="{L}zigra-horizontal-cor-fundo-escuro.svg" style="height:46px"><div style="position:absolute;right:-30px;top:120px;width:300px;height:16px;background:#B7F34A;transform:rotate(-15deg)"></div>
-<div style="position:absolute;left:28px;bottom:26px;font:13px 'DM Sans'"><b>[Nome Sobrenome]</b><br>Direção criativa<br>[e-mail] · [WhatsApp]</div></div>
+<div style="position:absolute;left:28px;bottom:26px;font:13px 'DM Sans'"><b>[Nome Sobrenome]</b><br>Direção criativa<br>(62) 99553-1398 · @zigramarketing</div></div>
 <p class="sm muted" style="margin-top:10px">Cartão 85×55 mm · frente Carvão</p></div>
 <div style="position:absolute;left:560px;top:210px;width:460px;height:290px;background:#fff;border:1px solid #ddd;padding:24px;font:14px 'DM Sans'">
-<div style="display:flex;gap:16px;align-items:center;border-left:4px solid #B7F34A;padding-left:14px"><img src="{L}zigra-simbolo-cor-fundo-claro.svg" style="width:70px"><div><b>[Nome Sobrenome]</b><br>Direção criativa · ZIGRA Studio<br><span style="color:#77766F">[WhatsApp] · [e-mail] · [site]</span><br><b>Marcas em movimento.</b></div></div>
+<div style="display:flex;gap:16px;align-items:center;border-left:4px solid #B7F34A;padding-left:14px"><img src="{L}zigra-simbolo-cor-fundo-claro.svg" style="width:70px"><div><b>[Nome Sobrenome]</b><br>Direção criativa · ZIGRA Studio<br><span style="color:#77766F">(62) 99553-1398 · @zigramarketing · zigra-vert.vercel.app</span><br><b>Marcas em movimento.</b></div></div>
 <p class="sm muted" style="margin-top:30px">Assinatura de e-mail (HTML pronto em <code>05-CANAIS/email/</code>)</p></div>
 <div style="position:absolute;left:1060px;top:210px;width:476px"><img src="file://{R}/04-COMERCIAL/portfolio/previews/pagina-01.jpg" style="width:476px"><p class="sm muted" style="margin-top:8px">Apresentações e propostas: fundo Carvão, destaque Lime, layout 16:9.</p></div>
 <div style="position:absolute;left:64px;bottom:60px;width:1470px" class="p">Propostas comerciais: minimalistas e objetivas (Off-white, Carvão, 1 destaque). Relatórios: visual limpo, gráficos com a paleta e Carvão como cor de série principal. Vídeo: abertura com entrada diagonal da barra, cortes secos, encerramento com o logotipo vertical sobre Carvão.</div>''')
@@ -264,8 +264,8 @@ add("dark", "19 Checklist e governança", '''
 <div class="kick c-lime">Governança</div>
 <p>Toda peça nova de um fornecedor passa pelo checklist antes de publicar. Mudanças no símbolo, na paleta ou nas fontes exigem nova versão deste manual.</p>
 <div class="kick c-lime" style="margin-top:20px">Pendências de validação</div>
-<p class="sm">D-01 aprovação do símbolo vetorial e do wordmark em Space Grotesk · D-04 contatos oficiais (domínio, e-mail, WhatsApp, @) · Pantone/CMYK a validar em prova de impressão.</p>
-<div class="kick c-lime" style="margin-top:20px">Versão</div><p class="sm">v2.0 · dezembro de 2026 · substitui o manual v1.</p></div>''')
+<p class="sm">D-01 símbolo e wordmark: <b>aprovados</b>. Contatos oficiais: WhatsApp (62) 99553-1398 · Instagram @zigramarketing · site zigra-vert.vercel.app. Pendente: e-mail profissional · Pantone/CMYK a validar em prova de impressão.</p>
+<div class="kick c-lime" style="margin-top:20px">Versão</div><p class="sm">v2.1 · dezembro de 2026 · logo aprovado · substitui o manual v1.</p></div>''')
 
 css = open(os.path.join(os.path.dirname(__file__), "manual.css")).read()
 html = f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>ZIGRA — Manual de identidade v2</title><style>{css}</style></head><body>{"".join(pages)}</body></html>'
