@@ -1,0 +1,7 @@
+Cada projeto deve ter:
+- Nome da marca.
+- Desafio.
+- Conceito criativo.
+- Estratégia aplicada.
+- Entregáveis.
+- Resultado, quando houver dados reais.

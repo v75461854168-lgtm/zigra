@@ -1,0 +1,6 @@
+A primeira tela deve responder imediatamente:
+- Quem é a agência?
+- O que ela faz?
+- Para quem trabalha?
+- Como entrar em contato?
+O movimento visual deve ser sutil, com animação de tipografia, imagens e elementos gráficos.
