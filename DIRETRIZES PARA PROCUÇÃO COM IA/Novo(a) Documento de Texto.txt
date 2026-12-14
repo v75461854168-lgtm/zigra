@@ -1,0 +1,11 @@
+O fluxo de criação deve ser:
+1. Definir objetivo da campanha.
+2. Criar conceito visual e referências.
+3. Preparar prompt e direção de arte.
+4. Gerar alternativas de imagens e vídeos.
+5. Selecionar e fazer pós-produção.
+6. Validar fidelidade dos produtos e identidade.
+7. Adaptar para formatos de distribuição.
+O Google Flow e o Higgsfield podem entrar na produção de vídeos, enquanto o Gemini e o Claude apoiam conceito, roteiro, direção e revisão.
+
+A regra criativa da ZIGRA será: IA produz possibilidades; direção criativa transforma possibilidades em campanhas.
