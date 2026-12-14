@@ -1,5 +1,7 @@
 # ZIGRA Studio — Auditoria completa do estado atual
 
+> **Registro histórico (14/12/2026).** Esta auditoria reflete o estado antes da construção, com a capacidade de 5 h/semana do briefing. Depois dela, o usuário definiu **14 h/semana**, novos preços de referência e as decisões D-01, D-04 e D-06. O estado atual está em `STATUS_DO_PROJETO.md`.
+
 **Data:** 14/12/2026 · **Escopo:** todos os 205 arquivos do repositório `zigra` (branch de origem, 7 commits "adicionando referencias") e o código do site de referência.
 **Método:** leitura integral de todos os `.txt`, extração de texto dos 4 PDFs, renderização visual de PDFs e imagens (folhas de contato), inspeção do `index.html`, comparação de hashes para duplicatas e verificação técnica dos arquivos de logotipo.
 

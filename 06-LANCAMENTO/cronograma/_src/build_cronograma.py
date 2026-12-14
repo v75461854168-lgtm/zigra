@@ -39,37 +39,45 @@ for i,c in enumerate(cols,1):
 for col,w in zip('ABCDEFGHI',[6,12,8,12,16,58,30,9,8]): ws.column_dimensions[col].width=w
 ws.freeze_panes='A4'
 tasks = [
- (1,'Setup','—','Configurar perfil do Instagram: avatar, nome, bio A, link','CONFIGURACAO_DE_CANAIS.md',1),
- (1,'Setup','—','WhatsApp Business: perfil, saudação, ausência, respostas rápidas','ROTEIROS_DE_ATENDIMENTO.md',1),
- (2,'Setup','—','Assinatura de e-mail + contatos na apresentação e portfólio','assinatura-email.html',0.5),
- (2,'Site','—','Publicar site v2 com número real (P1–P2)','CORRECOES_DO_SITE.md',0.5),
- (3,'Instagram','Lote','Produzir os 9 posts da grade inicial','SISTEMA_EDITORIAL_E_PAUTAS.md',2),
- (5,'Prospecção','—','Listar 30 marcas-alvo (aba Prospecção)','Plano §5',0),
+ (1,'Setup','—','Configurar perfil do Instagram @zigramarketing: avatar, nome, bio, link do WhatsApp','CONFIGURACAO_DE_CANAIS.md',1),
+ (1,'Setup','—','WhatsApp Business (62) 99553-1398: perfil, saudação, ausência, respostas rápidas, catálogo','ROTEIROS_DE_ATENDIMENTO.md',1),
+ (2,'Setup','—','Assinatura de e-mail + revisar apresentação e portfólio','assinatura-email.html',0.5),
+ (2,'Site','—','Testar formulário e Instagram no site publicado (ver CORRECOES_DO_SITE.md)','CORRECOES_DO_SITE.md',0.5),
+ (3,'Instagram','Lote','Gerar imagens no Nano Banana para os 9 posts iniciais','GUIA_NANO_BANANA.md',2),
+ (4,'Instagram','Lote','Montar os 9 posts nos templates + legendas','SISTEMA_EDITORIAL_E_PAUTAS.md',3),
+ (5,'Prospecção','—','Listar 60 marcas-alvo (aba Prospecção)','Plano §5',4),
+ (6,'Reserva','—','Ensaiar o Diagnóstico: aplicar o modelo em 1 marca da lista (sem enviar)','MODELO_DIAGNOSTICO_VITRINE_DIGITAL.md',2),
  (8,'Instagram','Institucional','Post 1 — Manifesto','Feed 01',0),
  (8,'Instagram','THINKS','Post 2 — Estar presente não é se destacar','Feed 02',0),
  (8,'Instagram','CASES','Post 3 — Ateliê Nora (conceitual)','Feed 06',0),
  (9,'Instagram','NOTE','Post 4 — 3 ajustes rápidos','Feed 07',0),
  (9,'Instagram','CREATES','Post 5 — PASSO A/B/C (conceitual)','Feed 04',0),
- (9,'Instagram','Serviço','Post 6 — Diagnóstico de Vitrine Digital','Feed 11',0),
- (8,'Stories','—','Stories "Novo estúdio" + enquete','Stories S1, S2',0.25),
- (9,'Relacionamento','—','Mensagem para rede próxima (até 20) pedindo indicação','ROTEIROS_DE_ATENDIMENTO.md',0.75),
- (10,'Prospecção','—','Abordar marcas 1–5','Aba Prospecção',1),
+ (9,'Instagram','Serviço','Post 6 — Diagnóstico de Vitrine Digital (a partir de R$ 750)','Feed 11',0),
+ (8,'Stories','—','Stories "Novo estúdio" + enquete','Stories S1, S2',0.5),
+ (9,'Relacionamento','—','Mensagem para rede próxima (até 20) pedindo indicação','ROTEIROS_DE_ATENDIMENTO.md',1),
+ (10,'Prospecção','—','Abordar marcas 1–10','Aba Prospecção',2),
  (11,'Instagram','LAB','Post 7 — IA produz possibilidades','Feed 05',0),
- (12,'Prospecção','—','Abordar marcas 6–10 + follow-up D+2','Aba Prospecção',1.25),
+ (11,'Instagram','Lote','Stories da semana + responder comentários e directs','—',1),
+ (12,'Prospecção','—','Abordar marcas 11–20 + follow-up D+2','Aba Prospecção',2),
  (13,'Instagram','THINKS','Post 8 — 5 erros (carrossel)','Feed 08–10',0),
- (13,'Conversas','—','Responder, agendar conversas','—',1),
- (15,'Instagram','Lote','Produzir posts da S3–S4 (4 posts)','Banco de pautas',1),
+ (13,'Instagram','Lote','Produzir 2 posts da S3','Banco de pautas',1.5),
+ (13,'Conversas','—','Responder, agendar e fazer conversas (vídeo)','QUALIFICACAO_E_DESCOBERTA.md',3),
+ (14,'Reserva','—','Entrega a clientes (Diagnóstico) ou banco de conteúdo','—',3),
  (15,'Instagram','CASES','Post 9 — LUME (conceitual)','Feed 12',0),
- (16,'Prospecção','—','Abordar marcas 11–20 + follow-ups D+5','Aba Prospecção',2),
+ (15,'Instagram','Lote','Produzir 2 posts da S4 + Stories','Banco de pautas',2.5),
+ (16,'Prospecção','—','Abordar marcas 21–40 + follow-ups D+5','Aba Prospecção',4),
  (17,'Instagram','THINKS','Post da S3 (banco de pautas)','Feed 02',0),
- (18,'Conversas','—','Conversas de 20 min (meta: 3 agendadas)','QUALIFICACAO_E_DESCOBERTA.md',1),
+ (18,'Conversas','—','Conversas de 20 min (meta: 4 na semana)','QUALIFICACAO_E_DESCOBERTA.md',2.5),
  (19,'Instagram','Serviço','Post de serviço (Diagnóstico)','Feed 11',0),
- (19,'Propostas','—','Enviar propostas das conversas quentes','Modelo de proposta',1),
- (22,'Prospecção','—','Abordar marcas 21–30 + follow-ups D+10','Aba Prospecção',1.5),
+ (19,'Propostas','—','Enviar propostas das conversas quentes','Modelo de proposta',1.5),
+ (20,'Reserva','—','Entrega a clientes (Diagnóstico/projeto)','—',3.5),
+ (22,'Prospecção','—','Abordar marcas 41–60 + follow-ups D+10','Aba Prospecção',3),
+ (22,'Instagram','Lote','Produzir posts do mês 2 (lote) + Stories','Banco de pautas',2.5),
  (23,'Instagram','CASES','Post da S4','Feed 06',0),
- (24,'Conversas','—','Conversas e propostas (validade 7 dias)','—',1.5),
+ (24,'Conversas','—','Conversas e propostas (validade 7 dias)','—',2.5),
  (26,'Instagram','NOTE','Post da S4','Feed 07',0),
  (26,'Propostas','—','Follow-up das propostas','ROTEIROS_DE_ATENDIMENTO.md',1),
+ (27,'Reserva','—','Entrega a clientes (Diagnóstico/projeto/Start)','—',4.5),
  (30,'Revisão','—','Revisar KPIs e decidir o mês 2 (Plano §7)','Aba KPIs',0.5),
 ]
 for i,(d,canal,frente,tarefa,arq,h) in enumerate(tasks):
@@ -84,11 +92,11 @@ last=3+len(tasks)
 dv=DataValidation(type='list', formula1='"Sim,Não"', allow_blank=True); ws.add_data_validation(dv); dv.add(f'I4:I{last}')
 ws.conditional_formatting.add(f'I4:I{last}', CellIsRule(operator='equal', formula=['"Sim"'], fill=PatternFill('solid', fgColor=LIME)))
 r=last+2
-ws.cell(row=r,column=6,value='Horas por semana (meta ≤ 5)').font=Font(name='Arial', bold=True)
+ws.cell(row=r,column=6,value='Horas por semana (meta ≤ 14)').font=Font(name='Arial', bold=True)
 for k in range(4):
     ws.cell(row=r+1+k,column=6,value=f'S{k+1}').font=base
     ws.cell(row=r+1+k,column=8,value=f'=SUMIF($C$4:$C${last},"S{k+1}",$H$4:$H${last})').font=base
-    ws.cell(row=r+1+k,column=9,value=f'=IF(H{r+1+k}>5,"ACIMA","ok")').font=base
+    ws.cell(row=r+1+k,column=9,value=f'=IF(H{r+1+k}>14,"ACIMA","ok")').font=base
 
 # --- Prospecção
 ws = wb.create_sheet('Prospecção')
@@ -111,10 +119,10 @@ ws.conditional_formatting.add('N2:N61', CellIsRule(operator='equal', formula=['"
 ws = wb.create_sheet('KPIs')
 header(ws, ['Indicador','Meta 30 dias (hipótese)','Real','% da meta','Fonte'], [34,22,12,12,40])
 P="'Prospecção'!"
-k=[('Marcas abordadas',30,f'=COUNTIF({P}N2:N61,">=2*")-COUNTIF({P}N2:N61,"1*")+0','Aba Prospecção'),
+k=[('Marcas abordadas',60,f'=COUNTIF({P}N2:N61,">=2*")-COUNTIF({P}N2:N61,"1*")+0','Aba Prospecção'),
    ('Responderam',None,None,'Aba Prospecção'),
-   ('Conversas de 20 min',5,None,'Aba Prospecção'),
-   ('Propostas enviadas',3,None,'Aba Prospecção'),
+   ('Conversas de 20 min',8,None,'Aba Prospecção'),
+   ('Propostas enviadas',5,None,'Aba Prospecção'),
    ('Fechamentos',2,f'=COUNTIF({P}N2:N61,"6 Fechado")','Aba Prospecção'),
    ('Pedidos com a palavra DIAGNÓSTICO',None,None,'WhatsApp — etiqueta (entrada manual)'),
    ('Salvamentos médios por post',None,None,'Instagram Insights (entrada manual; linha de base)'),

@@ -1,12 +1,12 @@
 # ZIGRA Studio — Arquitetura de serviços e operação comercial v2
 
-> **Status dos valores:** todos os preços deste documento são **[HIPÓTESE]**. Eles vêm dos materiais existentes (site e apresentação v1) e **não foram validados** por custo, horas, impostos e margem. A validação é feita na planilha `ZIGRA_precificacao_e_capacidade.xlsx` (nesta pasta). Não publique novos valores antes de preenchê-la (decisão **D-02**).
+> **Status dos valores (atualizado em 14/12/2026):** preços e premissas seguem a planilha revisada pelo usuário, `04-COMERCIAL/ZIGRA_precificacao_e_capacidade_revisada_2026.xlsx`: **14 h/semana**, meta de **R$ 5.000/mês** e preços de referência dos planos de **R$ 1.490 / 2.490 / 3.990**. As faixas de projeto usam fontes públicas brasileiras de 2026, citadas na aba "Revisão 2026". São **valores de referência**: o preço final de cada cliente é confirmado em proposta. Alíquota, custos e % faturável ainda são hipóteses (D-02, D-05).
 
 ---
 
 ## 1. Lógica da oferta
 
-A oferta foi reorganizada em **uma escada de valor**: cada degrau reduz o risco da decisão seguinte do cliente e cabe em uma operação de **até 5 horas por semana**.
+A oferta foi reorganizada em **uma escada de valor**: cada degrau reduz o risco da decisão seguinte do cliente e cabe em uma operação de **até 14 horas por semana**.
 
 ```
   ENTRADA                 PROJETOS                     RECORRÊNCIA
@@ -37,30 +37,41 @@ A oferta foi reorganizada em **uma escada de valor**: cada degrau reduz o risco 
 
 ## 2. Capacidade: o limite que define a oferta
 
-**[FATO do briefing]** disponibilidade de até 5 h/semana ≈ **21 h/mês**.
-**[HIPÓTESE]** estimativa de horas por entregável (ajustável na planilha):
+**[DECISÃO do usuário]** disponibilidade de **14 h/semana ≈ 60,6 h/mês**. Com 60% faturáveis (os outros 40% ficam para prospecção, gestão e estudo), restam **≈ 36,4 h/mês vendáveis**.
+**[HIPÓTESE]** horas por entregável, revisadas na planilha (registrar as horas reais nos primeiros clientes):
 
 | Item | Horas |
 |---|---|
-| Post estático | 0,75 |
-| Carrossel (até 8 lâminas) | 1,5 |
-| Reel / vídeo curto (roteiro + edição, material do cliente) | 1,5 |
-| Sequência de Stories (até 5 telas) | 0,5 |
-| Planejamento mensal | 2,0 |
-| Relatório mensal | 1,0 |
-| Reunião mensal | 1,0 |
-| Aprovações, ajustes e mensagens | 1,5 |
-| Gestão de Meta Ads (mês) | 4,0 |
+| Post estático | 1,0 |
+| Carrossel (até 8 lâminas) | 2,0 |
+| Reel / vídeo curto (edição com material do cliente) | 2,0 |
+| Sequência de Stories (até 5 telas) | 0,75 |
+| Planejamento mensal | 2,5 |
+| Relatório mensal | 1,5 |
+| Reunião | 0,75 |
+| Aprovações, ajustes e mensagens (mês) | 2,0 |
+| Gestão de Meta Ads (mês) | 3,5 |
+| Landing page de campanha (unidade) | 14 |
 
 **Resultado (calculado na planilha):**
 
-| Plano | Horas/mês estimadas | Cabe em 21 h/mês? |
-|---|---|---|
-| Fashion Start | ≈ 19,5 h | Sim, com **1 cliente** e **zero** prospecção |
-| Fashion Growth | ≈ 33 h | **Não** |
-| Fashion Performance | ≈ 50 h | **Não** |
+| Plano | Horas/mês | Cabe em 36,4 h faturáveis? | Valor-hora implícito* |
+|---|---|---|---|
+| Fashion Start | ≈ 25,8 h | **Sim**, 1 cliente (sobram ~10 h, ou seja, 2 Diagnósticos) | ≈ R$ 53/h |
+| Fashion Growth | ≈ 43,3 h | **Não** | ≈ R$ 52/h |
+| Fashion Performance | ≈ 62,7 h | **Não** | ≈ R$ 58/h |
 
-> **Conclusão [RECOMENDAÇÃO — decisão D-03]:** com 5 h/semana, a ZIGRA deve, nos primeiros 90 dias, **vender projetos fechados** (Diagnóstico, Campanha de Coleção, Identidade) e aceitar **no máximo 1 cliente recorrente** no Fashion Start. Growth e Performance ficam na vitrine como horizonte, com início condicionado a aumento de horas ou a um parceiro (freelancer de edição, por exemplo).
+\* Preço de referência descontados imposto e taxa (hipóteses), dividido pelas horas.
+
+**Leitura financeira [FATO da planilha, com premissas provisórias]:**
+- Valor-hora mínimo para a meta (R$ 5.000 + R$ 350 de custos, com imposto, taxa e reserva): **≈ R$ 182/h**.
+- Faturamento necessário: **≈ R$ 6.600/mês**.
+- Carteira máxima que cabe hoje (1 Start + 2 Diagnósticos de R$ 750): **≈ R$ 2.990/mês**, menos da metade da meta.
+
+> **Conclusão [RECOMENDAÇÃO, decisão D-03]:** os preços de referência estão alinhados ao mercado, mas **as horas por plano são altas demais para esses preços**. Nos primeiros 90 dias:
+> 1. Aceitar **no máximo 1 cliente recorrente** (Fashion Start) e completar a agenda com **projetos fechados**, que pagam melhor por hora: Diagnóstico ≈ R$ 137–218/h; Identidade, Landing e Site ≈ R$ 91–228/h.
+> 2. **Medir as horas reais** do primeiro cliente Start. A planilha estima ~26 h; a recomendação B dela é levar o Start a **12–15 h/mês** (ex.: 6 publicações e 1 Reel) ou reajustar o preço. Decida com as horas medidas, não com a estimativa.
+> 3. Growth e Performance ficam na vitrine como horizonte, com início condicionado a um parceiro (edição de vídeo ou tráfego) ou a mais horas.
 
 ---
 
@@ -81,7 +92,7 @@ A oferta foi reorganizada em **uma escada de valor**: cada degrau reduz o risco 
 | Adicionais | Aplicação das ações (orçada à parte); valor do Diagnóstico **abatido** se o cliente contratar um projeto ou plano em até 30 dias |
 | Indicadores | Taxa de conversão Diagnóstico → projeto/plano; satisfação (NPS informal) |
 | Horas estimadas | 5 h |
-| Valor | **A definir (D-02)**. A planilha sugere o preço com base no valor-hora |
+| Valor | **R$ 750–1.200** (faixa de referência). Pela planilha, 5 h × R$ 182 ≈ R$ 908. Sugestão de lançamento: R$ 750 para os 3 primeiros clientes, abatidos se contratarem em até 30 dias |
 
 ### 3.1 Fashion Start — gestão criativa de conteúdo (essencial)
 
@@ -98,7 +109,7 @@ A oferta foi reorganizada em **uma escada de valor**: cada degrau reduz o risco 
 | Adicionais | Reel extra · carrossel extra · campanha de coleção · imagens com IA · Setup de Meta Ads |
 | Indicadores | Consistência (100% do calendário publicado) · alcance médio · salvamentos e compartilhamentos · **cliques no WhatsApp/link** · conversas iniciadas · vendas atribuídas informadas pelo cliente |
 | Contrato | Mensal, mínimo recomendado de 3 meses (D-05) |
-| Valor | R$ 1.190/mês **[HIPÓTESE]** |
+| Valor | **R$ 1.490/mês** (referência) |
 
 ### 3.2 Fashion Growth — conteúdo + aquisição
 
@@ -109,8 +120,8 @@ A oferta foi reorganizada em **uma escada de valor**: cada degrau reduz o risco 
 | Entregáveis/mês | 12 publicações · 8 sequências de Stories · 4 vídeos curtos · planejamento de 1 campanha · criação de anúncios · gestão de Meta Ads (1 conta) · otimização semanal · relatório de performance · 1 reunião |
 | Limites | 1 plataforma de anúncios (Meta) · verba de mídia paga pelo cliente direto à plataforma · sem garantia de resultado |
 | Indicadores | Custo por conversa iniciada · CTR · alcance de público novo · conversas → vendas (informadas) |
-| Condição | **Disponível somente com capacidade ≥ 35 h/mês** (D-03) |
-| Valor | R$ 1.990/mês **[HIPÓTESE]** |
+| Condição | **Disponível somente com ≥ 45 h faturáveis/mês** ou com parceiro (D-03) |
+| Valor | **R$ 2.490/mês** (referência) |
 
 ### 3.3 Fashion Performance — operação completa
 
@@ -121,18 +132,18 @@ A oferta foi reorganizada em **uma escada de valor**: cada degrau reduz o risco 
 | Limites | Não inclui desenvolvimento de e-commerce, produção presencial nem integrações especiais |
 | Indicadores | ROAS (quando houver dados de venda) · taxa de conversão da landing · custo por aquisição |
 | Condição | **Disponível somente com equipe/parceiros** (D-03) |
-| Valor | R$ 3.490/mês **[HIPÓTESE]** |
+| Valor | **R$ 3.990/mês** (referência) |
 
 ### 3.4 Projetos sob demanda
 
-| Projeto | Problema | Entregáveis | Limites | Prazo | Faixa [HIPÓTESE] |
+| Projeto | Problema | Entregáveis | Limites | Prazo | Faixa de referência (planilha 2026) |
 |---|---|---|---|---|---|
-| **Identidade de Marca** | Marca parecida com as outras | Diagnóstico, posicionamento, persona, tom de voz, logotipo (2 rotas → 1 refinada), paleta, tipografia, mini-manual (10–15 p.), 6 templates de feed | 2 rodadas de revisão por etapa; não inclui registro no INPI | 3–4 semanas | R$ 800–2.000 |
-| **Campanha de Coleção** (com IA) | Lançamento que passa despercebido | Conceito criativo, moodboard, 6–10 imagens (fotos do cliente tratadas e/ou imagens geradas com IA, preservando o produto), 1 carrossel, 3 Stories, 1 Reel, 3 criativos de anúncio | Fidelidade do produto revisada; o cliente envia fotos de referência das peças | 2 semanas | R$ 500–1.200 |
-| **Landing Page** | Interesse que se perde no caminho | 1 página responsiva (coleção, institucional ou captação), integração com WhatsApp, pixel/analytics básico | Até 6 seções; textos e fotos do cliente ou da ZIGRA; hospedagem/domínio por conta do cliente | 2–3 semanas | R$ 1.200–2.500 |
-| **Site institucional** | Marca sem casa própria | Até 5 páginas | — | 4–6 semanas | R$ 2.000–4.000 |
-| **Setup de Meta Ads** | Impulsionar sem método | Estrutura de conta, pixel, públicos, 1 campanha, 3 criativos, guia de leitura | Não inclui gestão contínua | 1 semana | R$ 400–700 |
-| **Implantação inicial** (planos) | Base desorganizada | Diagnóstico, organização de acessos, briefing, linha editorial, templates, métricas, planejamento do 1º mês | Cobrado 1 vez | 2 semanas | R$ 500–900 |
+| **Identidade de Marca** | Marca parecida com as outras | Diagnóstico, posicionamento, persona, tom de voz, logotipo (2 rotas → 1 refinada), paleta, tipografia, mini-manual (10–15 p.), 6 templates de feed | 2 rodadas de revisão por etapa; não inclui registro no INPI | 3–4 semanas | R$ 2.500–5.000 |
+| **Campanha de Coleção** (com IA) | Lançamento que passa despercebido | Conceito criativo, moodboard, 6–10 imagens (fotos do cliente tratadas e/ou imagens geradas com IA, preservando o produto), 1 carrossel, 3 Stories, 1 Reel, 3 criativos de anúncio | Fidelidade do produto revisada; o cliente envia fotos de referência das peças | 2 semanas | R$ 1.200–2.500 |
+| **Landing Page** | Interesse que se perde no caminho | 1 página responsiva (coleção, institucional ou captação), integração com WhatsApp, pixel/analytics básico | Até 6 seções; textos e fotos do cliente ou da ZIGRA; hospedagem/domínio por conta do cliente | 2–3 semanas | R$ 1.800–3.500 |
+| **Site institucional** | Marca sem casa própria | Até 5 páginas | — | 4–6 semanas | R$ 3.000–6.000 |
+| **Setup de Meta Ads** | Impulsionar sem método | Estrutura de conta, pixel, públicos, 1 campanha, 3 criativos, guia de leitura | Não inclui gestão contínua | 1 semana | R$ 500–1.000 |
+| **Implantação inicial** (planos) | Base desorganizada | Diagnóstico, organização de acessos, briefing, linha editorial, templates, métricas, planejamento do 1º mês | Cobrado 1 vez | 2 semanas | R$ 600–1.200 |
 | E-commerce, automação de WhatsApp | — | — | — | — | Sob consulta |
 
 ---

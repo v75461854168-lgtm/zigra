@@ -70,7 +70,7 @@ Legendas prontas em `03-CONTENT/SISTEMA_EDITORIAL_E_PAUTAS.md`.
 | Descrição (até 256) | `Estúdio de marketing criativo para marcas de moda. Estratégia, identidade, conteúdo e campanhas com direção de arte e IA com critério. Comece pelo Diagnóstico de Vitrine Digital. Marcas em movimento.` |
 | Horário | [seg–sex 9h–18h] |
 | Foto | avatar oficial |
-| Catálogo | 3 itens: Diagnóstico de Vitrine Digital · Projetos (Identidade, Campanha, Landing) · Gestão Criativa de Conteúdo. Preço: "sob proposta" até validar (D-02) |
+| Catálogo | 3 itens: Diagnóstico de Vitrine Digital · Projetos (Identidade, Campanha, Landing) · Gestão Criativa de Conteúdo. Preços: Diagnóstico "a partir de R$ 750"; projetos e planos "sob proposta" (faixas na arquitetura de serviços) |
 | Etiquetas | `Novo lead` · `Qualificado` · `Conversa agendada` · `Proposta enviada` · `Cliente` · `Não agora` |
 | Mensagens e atalhos | `04-COMERCIAL/atendimento/ROTEIROS_DE_ATENDIMENTO.md` |
 | Próxima ação esperada | Agendar conversa de 20 min |
@@ -114,7 +114,7 @@ O público prioritário (donas de boutique) usa pouco o LinkedIn. Recomendação
 - [x] D-04: @zigramarketing · WhatsApp (62) 99553-1398 · site mantido · [ ] e-mail profissional
 - [x] D-01: símbolo vetorial aprovado
 - [x] D-06: Brasil, remoto
-- [ ] D-02: preencher a planilha e definir o preço do Diagnóstico
+- [x] D-02: preços de referência da planilha revisada 2026 (Diagnóstico a partir de R$ 750)
 
 **Instagram**
 - [ ] Converter para conta profissional e preencher nome, categoria e bio

@@ -2,7 +2,7 @@
 
 > **Status:** RECOMENDAÇÃO pronta para uso, pendente de aprovação.
 > **Base:** frentes THINKS, CREATES, LAB, CASES e NOTE (DECISÃO existente, nomes no singular: C-01), plataforma de marca, conceito "Deslocamento" e templates de `03-CONTENT/templates/`.
-> **Capacidade:** cabe em até **1,5 h/semana**, produzindo em lote 1 vez por quinzena. O restante das 5 h vai para prospecção e entrega.
+> **Capacidade:** cabe em até **2,5 h/semana** (≈ 5 h por quinzena), incluindo a geração de imagens no Nano Banana, produzindo em lote 1 vez por quinzena. O restante das 14 h vai para prospecção, conversas e entrega.
 
 ## 1. Função de cada frente
 
@@ -64,7 +64,7 @@ Telas: (1) Estar presente não é se destacar. (2) Postar todo dia não cria uma
 > Antes de contratar um plano, entenda o que está travando a sua marca.
 > No Diagnóstico de Vitrine Digital, a ZIGRA analisa seu Instagram, sua bio, seus destaques, suas imagens e sua oferta, e entrega um relatório com prioridades e um plano de 30 dias.
 > Vagas limitadas por mês. Chame no WhatsApp com a palavra DIAGNÓSTICO.
-*(Valor só após D-02.)*
+*(Se quiser citar valor: "a partir de R$ 750", valor de lançamento.)*
 
 **7 · LAB — "IA produz possibilidades. Direção escolhe." (fluxo de 7 etapas)**
 > Por aqui, a IA não substitui a direção de arte; ela amplia as opções.
@@ -102,12 +102,13 @@ Datas sazonais de moda para encaixar: Dia das Mães (maio), Dia dos Namorados (j
 - Base: `#zigrastudio #marketingdemoda #marcasdemoda`
 - THINKS `#estrategiademarca` · CREATES `#direcaodearte` · LAB `#iacomcriterio` · CASES `#projetoconceitual` · NOTE `#dicasparaboutique`
 
-## 6. Fluxo de produção quinzenal (≈ 3 h a cada 15 dias)
+## 6. Fluxo de produção quinzenal (≈ 5 h a cada 15 dias)
 
 | Etapa | Tempo | Saída |
 |---|---|---|
 | Escolher 4 pautas do banco + 1 de Stories | 15 min | Lista |
 | Escrever textos e legendas | 60 min | Doc |
+| Gerar e selecionar imagens no Nano Banana (`lab/GUIA_NANO_BANANA.md`) | 120 min | Imagens aprovadas |
 | Montar as artes nos templates | 75 min | PNG 1080×1350 |
 | Revisão (checklist do manual + rótulo conceitual) | 15 min | OK |
 | Agendar (Meta Business Suite) | 15 min | Agendado |

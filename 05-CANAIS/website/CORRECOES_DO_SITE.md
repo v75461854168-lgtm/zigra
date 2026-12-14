@@ -5,7 +5,7 @@
 | Pasta | O que é | Uso |
 |---|---|---|
 | `site-atual-original/` | Código do site como estava no repositório | Preservado, intocado |
-| `site-atual-contatos/` | **Original + contatos oficiais**. Só 3 linhas mudam (ver abaixo) | Usar **somente se** o site publicado ainda tiver o número fictício |
+| `site-atual-contatos/` | **Original + contatos oficiais + preços revisados**. Só 6 linhas mudam (ver abaixo) | Publicar se o site estiver com o número fictício **ou** com os preços antigos |
 | `site-v2/` | Proposta de revisão (nomes de serviço, Diagnóstico, favicon) + contatos | Opcional, apenas como referência. Não substitui o site atual |
 
 ## 1. Verificação necessária (você, 2 minutos)
@@ -15,18 +15,20 @@ O código do repositório tem o WhatsApp fictício `5500000000000` e os links de
 Teste no site publicado:
 1. Preencha o formulário de contato e envie: deve abrir o WhatsApp **(62) 99553-1398**.
 2. No rodapé, clique em "Instagram ↗": deve abrir **@zigramarketing**.
+3. Na seção de planos: os preços devem ser **R$ 1.490 / 2.490 / 3.990**. O código do repositório ainda mostra R$ 1.190 / 1.990 / 3.490.
 
-Se os dois funcionarem, **não há nada a fazer**. Se não, publique `site-atual-contatos/index.html` no lugar do atual.
+Se tudo estiver certo, **não há nada a fazer**. Se não, publique `site-atual-contatos/index.html` no lugar do atual.
 
-## 2. O que muda em `site-atual-contatos/` (diferença mínima)
+## 2. O que muda em `site-atual-contatos/` (6 linhas)
 
 | Linha | Antes | Depois |
 |---|---|---|
 | 393 (rodapé) | Instagram `href="#"` · LinkedIn `href="#"` | Instagram → `instagram.com/zigramarketing` · LinkedIn trocado por **WhatsApp ↗** (`wa.me/5562995531398`), porque não há perfil de LinkedIn definido |
+| 347 · 353 · 359 (planos) | R$ 1.190 · R$ 1.990 · R$ 3.490 | **R$ 1.490 · R$ 2.490 · R$ 3.990** (planilha revisada 2026) |
 | 413 (aviso do formulário) | "Demonstração: configure o número…" | "Ao enviar, você será direcionado ao WhatsApp da ZIGRA com a mensagem pronta. Nenhum dado é armazenado por esta página." |
 | 459 (script) | `whatsappNumber = '5500000000000'` | `whatsappNumber = '5562995531398'` |
 
-Todo o resto (textos, preços, imagens, layout) fica idêntico ao original.
+Todo o resto (textos, imagens, layout) fica idêntico ao original.
 
 ## 3. Sugestões opcionais (não obrigatórias)
 
@@ -34,5 +36,4 @@ Ficam registradas para quando quiser revisar o site. Já estão aplicadas em `si
 - Trocar o serviço "Growth & Intelligence" pelo **Diagnóstico de Vitrine Digital**, a oferta de entrada.
 - Alinhar os nomes dos serviços com a apresentação comercial (C-07).
 - Usar o favicon vetorial novo.
-- Revisar os preços da seção `#planos` depois de D-02. A planilha revisada usa R$ 1.490 / 2.490 / 3.990.
 - Trocar a foto do hero, que vem do Unsplash, por uma imagem própria gerada no Nano Banana.
