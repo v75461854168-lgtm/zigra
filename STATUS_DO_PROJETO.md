@@ -26,6 +26,8 @@ Pendências detalhadas em `08-RELATORIOS/checklist/PENDENCIAS_E_VALIDACOES.md` �
 
 **Decisões de 14/12/2026:** D-01 aprovado · Instagram @zigramarketing · WhatsApp (62) 99553-1398 · site atual mantido · atuação no Brasil, remota (D-06) · imagens com Nano Banana · planilha de preços revisada pelo usuário (14 h/semana, R$ 1.490 / 2.490 / 3.990, Diagnóstico R$ 750–1.200), propagada para todos os documentos.
 
+**Textos para o Canva (15/12/2026):** `03-CONTENT/posts-canva/` tem os textos por camada, legendas e texto alternativo dos posts 18–23, dos Stories S1–S4, das capas de Reels R1–R3 e da capa P1, mais um CSV para o "Criar em lote".
+
 **Imagens (14/12/2026):** primeiro lote Nano Banana avaliado (`03-CONTENT/lab/avaliacao-2026-12/`). 12 imagens prontas para os templates; posts 5 (CREATES) e 9 (LUME) da grade inicial aguardam nova geração.
 
 ## Registro técnico
