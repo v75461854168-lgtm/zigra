@@ -15,6 +15,7 @@ Repositório da marca: estratégia, identidade, conteúdo, comercial, canais e l
 | `06-LANCAMENTO/` | Plano de 30 dias, planilha (calendário, CRM, KPIs), `.ics` | `estrategia/PLANO_DE_LANCAMENTO_30_DIAS.pdf` |
 | `07-ASSETS/` | Arquivos originais preservados, peças de IA antigas, referências de terceiros | `INVENTARIO.md` |
 | `08-RELATORIOS/` | QA, pendências | `checklist/PENDENCIAS_E_VALIDACOES.md` |
+| `09-PLATAFORMA/` | ZIGRA Studio, plataforma de gestão da agência (React + Supabase) | `README.md` |
 
 ## Natureza da informação
 

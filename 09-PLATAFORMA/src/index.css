@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/SpaceGrotesk.ttf") format("truetype");
+  font-weight: 300 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("/fonts/DMSans.ttf") format("truetype");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+/* Tokens oficiais — 02-BRANDING/sistema-visual/zigra-tokens.css */
+@theme {
+  --color-carvao: #171717;
+  --color-offwhite: #F5F2EB;
+  --color-lime: #B7F34A;
+  --color-roxo: #6655F5;
+  --color-coral: #FF705D;
+  --color-muted: #77766F;
+
+  /* superfícies derivadas do carvão (sem novas cores de marca) */
+  --color-ink-950: #101010;
+  --color-ink-900: #171717;
+  --color-ink-850: #1C1C1B;
+  --color-ink-800: #222221;
+  --color-ink-700: #2C2C2B;
+  --color-ink-600: #3A3A38;
+
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+
+  --tracking-kicker: 0.14em;
+  --ease-zigra: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    @apply bg-carvao text-offwhite font-sans antialiased;
+    font-size: 14px;
+    font-optical-sizing: auto;
+  }
+  h1, h2, h3, h4 { @apply font-display; letter-spacing: -0.02em; }
+  ::selection { background: var(--color-lime); color: var(--color-carvao); }
+  :focus-visible { outline: 2px solid var(--color-lime); outline-offset: 2px; }
+  * { scrollbar-width: thin; scrollbar-color: #3A3A38 transparent; }
+  input[type="date"]::-webkit-calendar-picker-indicator,
+  input[type="datetime-local"]::-webkit-calendar-picker-indicator { filter: invert(0.9); }
+}
+
+@layer components {
+  .kicker {
+    @apply font-display text-[11px] font-medium uppercase text-offwhite/55;
+    letter-spacing: var(--tracking-kicker);
+  }
+  .hairline { border-color: rgb(245 242 235 / 0.1); }
+  .surface { @apply bg-ink-850 border border-offwhite/10 rounded-2xl; }
+  .surface-hover { @apply transition-colors duration-200 hover:border-offwhite/25; }
+  .editorial { @apply bg-offwhite text-carvao rounded-2xl; }
+  .field-input {
+    @apply w-full rounded-xl border border-offwhite/12 bg-ink-950 px-3.5 py-2.5 text-sm text-offwhite
+           placeholder:text-offwhite/30 transition-colors duration-150
+           focus:border-lime/70 focus:outline-none disabled:opacity-50;
+  }
+  /* grafismo: barra diagonal a -15° inspirada no símbolo Z */
+  .z-bar { transform: rotate(-15deg); }
+}
+
+@keyframes zg-fade-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes zg-slide-in { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes zg-pop { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
+.animate-fade-up { animation: zg-fade-up .35s var(--ease-zigra) both; }
+.animate-slide-in { animation: zg-slide-in .3s var(--ease-zigra) both; }
+.animate-pop { animation: zg-pop .2s var(--ease-zigra) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
